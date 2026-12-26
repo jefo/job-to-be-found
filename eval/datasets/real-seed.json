@@ -1,0 +1,2668 @@
+{
+  "version": "0.2.0",
+  "description": "Real Telegram vacancies from local channel exports (raw texts are not committed). Profiles were extracted by the engine prompt with the default seed ontology; relevant labels were assigned by an assistant from the vacancy text and have not been human-reviewed. Do not treat as a gold benchmark.",
+  "domains": [
+    {
+      "id": "smm_content",
+      "supported": true,
+      "description": "SMM and content production vacancies from real channels"
+    },
+    {
+      "id": "1c_erp",
+      "supported": false,
+      "description": "1C / ERP development vacancies from real channels"
+    },
+    {
+      "id": "other",
+      "supported": true,
+      "description": "Hard negatives from other domains (web dev, design, marketing, sales, accounting)"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_real_smm_content",
+      "domain": "smm_content",
+      "title": "SMM Content Maker",
+      "profile": {
+        "specialty_title": "SMM Content Maker / Social Media Content Producer",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "manage",
+            "object": "brand social media accounts",
+            "context": "SMM for EdTech and e-commerce brands",
+            "cluster": "audience_engagement",
+            "confidence": 0.95,
+            "reasoning": "Running and maintaining brand social channels is core SMM / community management work — direct interaction with and growth of a social audience."
+          },
+          {
+            "action": "compose",
+            "object": "content plan",
+            "context": "editorial planning for social media channels",
+            "cluster": "project_coordination",
+            "confidence": 0.8,
+            "reasoning": "A content plan is a scheduling and organizational artifact that coordinates publishing cadence, formats and deadlines — a management/organization activity."
+          },
+          {
+            "action": "write",
+            "object": "social media posts and stories",
+            "context": "brand storytelling for social platforms",
+            "cluster": "storytelling",
+            "confidence": 0.85,
+            "reasoning": "Writing posts and stories is narrative construction designed to engage a follower audience; the text is narrative-driven rather than purely sales copy."
+          },
+          {
+            "action": "shoot",
+            "object": "short-form video (Reels, Shorts)",
+            "context": "mobile video production for social platforms",
+            "cluster": "visual_composition",
+            "confidence": 0.9,
+            "reasoning": "Filming short-form video is traditional visual production; no generative AI tools are mentioned, so the non-AI visual cluster applies."
+          },
+          {
+            "action": "edit",
+            "object": "Reels and Shorts videos",
+            "context": "post-production in CapCut",
+            "cluster": "visual_composition",
+            "confidence": 0.92,
+            "reasoning": "CapCut editing (cutting, timing, captions, transitions) is traditional video editing craft, not AI generation, so visual_composition is the correct cluster."
+          },
+          {
+            "action": "design",
+            "object": "visual assets and layouts",
+            "context": "Figma-based social media graphics",
+            "cluster": "visual_composition",
+            "confidence": 0.88,
+            "reasoning": "Figma is a conventional design tool for static layouts and graphics; work performed there is composition and design rather than AI content generation."
+          },
+          {
+            "action": "analyze",
+            "object": "audience reaction and engagement metrics",
+            "context": "post-publishing performance review of social content",
+            "cluster": "data_analysis",
+            "confidence": 0.82,
+            "reasoning": "Evaluating reactions to content involves reading reach, engagement and reaction metrics to draw quantitative conclusions about performance."
+          },
+          {
+            "action": "generate",
+            "object": "content concepts and formats",
+            "context": "ongoing ideation for brand social channels",
+            "cluster": "creative_ideation",
+            "confidence": 0.65,
+            "reasoning": "Producing a steady stream of post/story ideas for an editorial pipeline is concept development and brainstorming work."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "EdTech marketing",
+            "e-commerce marketing",
+            "short-form video (Reels, Shorts)",
+            "social media metrics and engagement analytics",
+            "content planning and editorial calendars",
+            "Figma",
+            "CapCut"
+          ]
+        }
+      },
+      "relevant": [
+        "real_smm_01",
+        "real_smm_02",
+        "real_smm_03",
+        "real_smm_04",
+        "real_smm_05",
+        "real_smm_06"
+      ]
+    },
+    {
+      "id": "cand_real_1c_developer",
+      "domain": "1c_erp",
+      "title": "1C Developer",
+      "profile": {
+        "specialty_title": "Разработчик 1С (ERP/УХ): бизнес-логика, отчётность, интеграции",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "дорабатывает",
+            "object": "конфигурации 1С:ERP и 1С:УХ",
+            "context": "корпоративные учётные системы",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.96,
+            "reasoning": "Изменение типовой конфигурации — это инженерная задача: анализ кода платформы, проектирование доработок, отладка. Кластеры ai_* неприменимы, генеративного ИИ в задаче нет."
+          },
+          {
+            "action": "пишет",
+            "object": "модули и бизнес-логику",
+            "context": "разработка на платформе 1С",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.95,
+            "reasoning": "Программирование модулей и реализация бизнес-правил — классическая разработка ПО, а не low-code автоматизация и не AI-инженерия."
+          },
+          {
+            "action": "разрабатывает",
+            "object": "отчёты на СКД",
+            "context": "аналитическая отчётность в 1С",
+            "cluster": "information_structuring",
+            "confidence": 0.78,
+            "reasoning": "СКД — это прежде всего структурирование наборов данных, иерархий, группировок и параметров отчёта, то есть превращение сложных данных в понятную структуру представления."
+          },
+          {
+            "action": "разрабатывает",
+            "object": "отчёты на СКД",
+            "context": "аналитическая отчётность в 1С",
+            "cluster": "data_analysis",
+            "confidence": 0.65,
+            "reasoning": "Второй аспект той же работы — расчётные показатели, агрегаты и метрики, извлекаемые из учётных данных; это работа с числами и метриками."
+          },
+          {
+            "action": "пишет",
+            "object": "запросы на языке 1С и SQL",
+            "context": "выборка и агрегация данных",
+            "cluster": "data_analysis",
+            "confidence": 0.85,
+            "reasoning": "Написание запросов к БД — извлечение, соединение и агрегирование числовых данных; ближе всего к работе с данными и метриками."
+          },
+          {
+            "action": "интегрирует",
+            "object": "1С с внешними системами по HTTP и через RabbitMQ",
+            "context": "системная интеграция и обмен сообщениями",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.93,
+            "reasoning": "Проектирование обмена, обработка ошибок, очереди и протоколы — инженерная интеграционная задача. RabbitMQ/HTTP — не AI-автоматизация (не n8n/агенты) и не AI-инженерия (нет ML/LLM API)."
+          },
+          {
+            "action": "внедряет и сопровождает",
+            "object": "ERP-систему",
+            "context": "жизненный цикл корпоративной системы",
+            "cluster": "project_coordination",
+            "confidence": 0.66,
+            "reasoning": "Внедрение и сопровождение подразумевают планирование этапов, координацию работ и организацию поддержки — управленческая и организационная активность."
+          },
+          {
+            "action": "сопровождает",
+            "object": "ERP-систему в эксплуатации",
+            "context": "поддержка пользователей и инцидентов",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.72,
+            "reasoning": "Эксплуатационная поддержка — это диагностика и устранение технических сбоев, что относится к техническому решению проблем."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С:ERP",
+            "1С:УХ (Управление холдингом)",
+            "платформа 1С:Предприятие",
+            "СКД (система компоновки данных)",
+            "язык запросов 1С",
+            "SQL и работа с СУБД",
+            "HTTP/REST-интеграции",
+            "RabbitMQ и обмен сообщениями",
+            "внедрение и сопровождение ERP"
+          ]
+        }
+      },
+      "relevant": [
+        "real_1c_01",
+        "real_1c_02",
+        "real_1c_03",
+        "real_1c_04"
+      ]
+    }
+  ],
+  "vacancies": [
+    {
+      "id": "real_smm_01",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "SMM-менеджер (Social Media Marketing Manager)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Create",
+            "object": "monthly content plan",
+            "context": "SMM content planning for multiple clients",
+            "cluster": "project_coordination",
+            "confidence": 0.82,
+            "reasoning": "Monthly content planning is a planning/organization activity: sequencing publications, allocating topics and deadlines across the calendar. It is management of work rather than ideation or data work."
+          },
+          {
+            "action": "Develop",
+            "object": "promo mechanics, contests and campaign concepts",
+            "context": "social media engagement campaigns",
+            "cluster": "creative_ideation",
+            "confidence": 0.75,
+            "reasoning": "Inventing contests and promo actions is concept development and brainstorming of engagement mechanics, which fits creative ideation."
+          },
+          {
+            "action": "Write",
+            "object": "engaging post and story texts",
+            "context": "social media copywriting",
+            "cluster": "persuasive_communication",
+            "confidence": 0.88,
+            "reasoning": "The posting explicitly lists copywriting skills; writing persuasive texts for posts and promos is copywriting/influence, so persuasive_communication is the right cluster."
+          },
+          {
+            "action": "Design",
+            "object": "social media post visuals in the company's brand style",
+            "context": "graphic design for feed posts",
+            "cluster": "visual_composition",
+            "confidence": 0.88,
+            "reasoning": "This is traditional graphic design (layout, brand styling) done in design tools, with no generative AI involved, so visual_composition applies."
+          },
+          {
+            "action": "Edit",
+            "object": "video footage for stories",
+            "context": "short-form vertical video montage",
+            "cluster": "visual_composition",
+            "confidence": 0.86,
+            "reasoning": "Video montage/editing of raw footage is explicitly part of the visual_composition cluster (video editing) and does not reference AI video generation."
+          },
+          {
+            "action": "Publish",
+            "object": "daily feed posts and stories",
+            "context": "social media account management",
+            "cluster": "audience_engagement",
+            "confidence": 0.9,
+            "reasoning": "Routine publishing and community-facing account upkeep is social media management and audience interaction, matching audience_engagement."
+          },
+          {
+            "action": "Handle",
+            "object": "comments, likes and direct-message broadcasts",
+            "context": "community management and audience communication",
+            "cluster": "audience_engagement",
+            "confidence": 0.92,
+            "reasoning": "Moderating comments and running mailings/broadcasts is direct social interaction with the audience, i.e., community management."
+          },
+          {
+            "action": "Operate",
+            "object": "promotion automation services (SMMplanner, Bridgit, InstaPlus)",
+            "context": "SaaS marketing automation workflows for scheduling and mass actions",
+            "cluster": "ai_automation_lowcode",
+            "confidence": 0.58,
+            "reasoning": "These are low-code/no-code SaaS platforms used to build automated publishing, messaging and engagement workflows. No generative AI is involved, so this is automation tooling rather than ai_content_creation; the closest available cluster is workflow automation, hence moderate confidence."
+          },
+          {
+            "action": "Search and parse",
+            "object": "target audience groups and bloggers",
+            "context": "audience research and influencer sourcing for outreach",
+            "cluster": "research_and_analysis",
+            "confidence": 0.82,
+            "reasoning": "Identifying and scraping target communities and bloggers is data gathering and lead/audience research, which is information collection rather than analytics or automation building."
+          },
+          {
+            "action": "Place",
+            "object": "posts in a partner network and with found bloggers",
+            "context": "partner/influencer placement outreach",
+            "cluster": "audience_engagement",
+            "confidence": 0.72,
+            "reasoning": "Coordinating placements and reaching out to partner channels and bloggers is distribution and relationship work with external audiences."
+          },
+          {
+            "action": "Manage",
+            "object": "up to five client accounts simultaneously",
+            "context": "multi-client agency SMM servicing",
+            "cluster": "project_coordination",
+            "confidence": 0.85,
+            "reasoning": "Running several client accounts in parallel is portfolio/task management and organization across stakeholders."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM and social platform mechanics (feed, stories, broadcasts)",
+            "content calendar planning and content marketing",
+            "copywriting and promotional text writing",
+            "graphic design and brand style application for social posts",
+            "short-form video editing",
+            "community management (comments, likes, DM mailings)",
+            "marketing automation SaaS tools (SMMplanner, Bridgit, InstaPlus)",
+            "target audience and blogger sourcing, parsing of communities",
+            "agency workflow with multiple concurrent clients",
+            "influencer/partner network placement"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_smm_02",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "SMM-специалист по продвижению личных брендов авторов курсов (Instagram)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "разрабатывать",
+            "object": "стратегию продвижения личных брендов авторов онлайн-курсов",
+            "context": "Instagram, онлайн-образование / инфобизнес",
+            "cluster": "creative_ideation",
+            "confidence": 0.7,
+            "reasoning": "Разработка концепции и стратегии продвижения — это создание идеи и плана позиционирования с нуля, что относится к концептуальной проработке, а не к исполнению SMM-активностей."
+          },
+          {
+            "action": "реализовывать",
+            "object": "продвижение аккаунтов в Instagram (3 аккаунта: 100, 50 и 25 тыс. подписчиков)",
+            "context": "SMM, ведение и рост социальных аккаунтов",
+            "cluster": "audience_engagement",
+            "confidence": 0.95,
+            "reasoning": "Прямое управление социальными аккаунтами, взаимодействие с аудиторией и её рост — ядро кластера audience_engagement (SMM и community management)."
+          },
+          {
+            "action": "увеличивать",
+            "object": "число подписчиков аккаунтов Instagram",
+            "context": "рост крупных аккаунтов (масштабирование до 100 тыс. подписчиков)",
+            "cluster": "audience_engagement",
+            "confidence": 0.93,
+            "reasoning": "Задача привлечения и удержания подписчиков в соцсети напрямую относится к работе с аудиторией и SMM."
+          },
+          {
+            "action": "монетизировать",
+            "object": "аудиторию через продажу онлайн-курсов",
+            "context": "продажи в Instagram, прогрев и конверсия подписчиков",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Монетизация аудитории подразумевает продающий контент, прогрев и продажи — сфера убеждающей коммуникации и копирайтинга."
+          },
+          {
+            "action": "формировать",
+            "object": "личный бренд автора курса",
+            "context": "контент-маркетинг в Instagram",
+            "cluster": "storytelling",
+            "confidence": 0.65,
+            "reasoning": "Личный бренд строится через нарратив, историю эксперта и контент, вовлекающий аудиторию, что соответствует storytelling."
+          },
+          {
+            "action": "отслеживать и подтверждать",
+            "object": "измеримые результаты и показатели роста аккаунтов",
+            "context": "отчётность по SMM-метрикам (подписчики, охваты, конверсии)",
+            "cluster": "data_analysis",
+            "confidence": 0.8,
+            "reasoning": "Требование конкретных измеримых результатов и показателей предполагает работу с метриками и цифрами — кластер data_analysis."
+          },
+          {
+            "action": "анализировать",
+            "object": "кейсы и бенчмарки крупных аккаунтов (от 100 тыс. подписчиков)",
+            "context": "рыночный анализ и разбор успешных практик роста",
+            "cluster": "research_and_analysis",
+            "confidence": 0.6,
+            "reasoning": "Изучение успешных кейсов роста аккаунтов и извлечение инсайтов — сбор информации и анализ, кластер research_and_analysis."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM и продвижение в Instagram",
+            "личный бренд и контент-маркетинг",
+            "монетизация аудитории и продажи онлайн-курсов",
+            "аналитика социальных аккаунтов и метрики роста",
+            "стратегическое планирование продвижения",
+            "работа с крупными аккаунтами (масштабирование до 100 тыс. подписчиков)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_smm_03",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "SMM-менеджер (Social Media Manager)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "разрабатывать",
+            "object": "еженедельный контент-план (контент, дизайн)",
+            "context": "SMM-проекты брендов",
+            "cluster": "creative_ideation",
+            "confidence": 0.72,
+            "reasoning": "Разработка контент-плана — это генерация идей и концепций публикаций, планирование креативных форматов; относится к порождению концепций, а не к чистому управлению проектом."
+          },
+          {
+            "action": "разрабатывать и реализовывать",
+            "object": "SMM-стратегии",
+            "context": "продвижение брендов в социальных медиа",
+            "cluster": "audience_engagement",
+            "confidence": 0.88,
+            "reasoning": "SMM-стратегия — это стратегия взаимодействия с аудиторией и её вовлечения в соцсетях, ядро кластера audience_engagement."
+          },
+          {
+            "action": "публиковать",
+            "object": "контент на площадках брендов",
+            "context": "операционное ведение соцсетей",
+            "cluster": "audience_engagement",
+            "confidence": 0.85,
+            "reasoning": "Публикация и ведение каналов — рутинная работа по присутствию в соцмедиа и общению с аудиторией."
+          },
+          {
+            "action": "контролировать модерацию",
+            "object": "дискуссий на площадках",
+            "context": "сообщества брендов в соцсетях",
+            "cluster": "audience_engagement",
+            "confidence": 0.88,
+            "reasoning": "Модерация обсуждений — прямое управление социальным взаимодействием в сообществе."
+          },
+          {
+            "action": "осуществлять мониторинг и реагирование",
+            "object": "сообществ, вопросов пользователей, спама и негативных комментариев",
+            "context": "community management в соцмедиа",
+            "cluster": "audience_engagement",
+            "confidence": 0.92,
+            "reasoning": "Классический community management: отслеживание, ответы и реакции на активность аудитории."
+          },
+          {
+            "action": "применять",
+            "object": "промо-инструменты (social ad, посевы в пабликах, рассылка ЛС, инвайтинг)",
+            "context": "продвижение брендов в социальных медиа",
+            "cluster": "audience_engagement",
+            "confidence": 0.78,
+            "reasoning": "Промо-инструменты соцсетей нацелены на охват и привлечение аудитории в социальных платформах; элемент влияния присутствует, но канал — SMM."
+          },
+          {
+            "action": "анализировать",
+            "object": "эффективность контента",
+            "context": "оценка результатов SMM-активности",
+            "cluster": "data_analysis",
+            "confidence": 0.87,
+            "reasoning": "Оценка показателей контента по метрикам — работа с числами и метриками."
+          },
+          {
+            "action": "анализировать",
+            "object": "эффективность рекламных кампаний",
+            "context": "платное продвижение в соцмедиа",
+            "cluster": "data_analysis",
+            "confidence": 0.9,
+            "reasoning": "Расчёт и интерпретация метрик рекламных кампаний (CPM, CPC, CTR, стоимость лида) — количественный анализ."
+          },
+          {
+            "action": "управлять",
+            "object": "репутацией бренда в социальных медиа",
+            "context": "reputation management",
+            "cluster": "audience_engagement",
+            "confidence": 0.8,
+            "reasoning": "Репутационный менеджмент в соцмедиа ведётся через коммуникацию с аудиторией и работу с отзывами/негативом в сообществах."
+          },
+          {
+            "action": "анализировать",
+            "object": "вовлечённость аудитории",
+            "context": "оценка SMM-показателей (ER, охват, активность)",
+            "cluster": "data_analysis",
+            "confidence": 0.86,
+            "reasoning": "Измерение вовлечённости — расчёт и интерпретация метрик аудитории."
+          },
+          {
+            "action": "формировать",
+            "object": "отчёты для клиентов",
+            "context": "клиентская отчётность агентства",
+            "cluster": "information_structuring",
+            "confidence": 0.75,
+            "reasoning": "Сбор и структурирование результатов в понятный клиенту отчёт — организация информации в ясную структуру."
+          },
+          {
+            "action": "работать",
+            "object": "в команде с консультантами над проектами клиентов",
+            "context": "агентская командная работа",
+            "cluster": "project_coordination",
+            "confidence": 0.6,
+            "reasoning": "Командное взаимодействие и согласование работ по нескольким проектам — организационно-управленческая компетенция."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM и ведение сообществ брендов в соцсетях (VK, Telegram, Instagram и др.)",
+            "контент-планирование и контент-производство",
+            "social advertising и промо-инструменты соцплатформ (посевы, инвайтинг, рассылки)",
+            "community management и модерация",
+            "reputation management в социальных медиа",
+            "SMM-аналитика: ER, охват, вовлечённость, эффективность рекламных кампаний",
+            "клиентская отчётность в агентской среде",
+            "маркетинг в целом и инструментарий SMM-платформ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_smm_04",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "Digital-ассистент / SMM-менеджер руководителя (удалённо)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Искать и отбирать",
+            "object": "информацию, изображения, инфографику, данные и контакты людей",
+            "context": "русско- и англоязычный интернет для образовательных онлайн-проектов",
+            "cluster": "research_and_analysis",
+            "confidence": 0.95,
+            "reasoning": "Задача — целенаправленный сбор и отбор релевантных данных из внешних источников (включая англоязычные), что ровно соответствует кластеру research_and_analysis. Здесь нет генерации контента, только поиск и анализ источников."
+          },
+          {
+            "action": "Редактировать и переписывать",
+            "object": "статьи",
+            "context": "повышение ёмкости и вовлекающей силы текста",
+            "cluster": "storytelling",
+            "confidence": 0.88,
+            "reasoning": "Ключевое требование — сделать текст более «вовлекающим», то есть выстроить нарратив и удержание внимания читателя; это функция storytelling, а не просто корректуры."
+          },
+          {
+            "action": "Транскрибировать",
+            "object": "начитанный голосом текст",
+            "context": "перевод аудиоматериалов в текстовый контент для статей и соцсетей",
+            "cluster": "information_structuring",
+            "confidence": 0.62,
+            "reasoning": "Речь идёт о преобразовании неструктурированного аудиопотока в структурированный текст; ближайший кластер — information_structuring (организация данных в понятную структуру). Специализированного «audio/transcription» кластера в онтологии нет."
+          },
+          {
+            "action": "Создавать",
+            "object": "изображения и инфографику для соцсетей и статей на сайт",
+            "context": "Canva, Figma и другие конструкторы изображений",
+            "cluster": "visual_composition",
+            "confidence": 0.93,
+            "reasoning": "Инструменты — Canva/Figma, а не генеративные AI-модели (Midjourney, SD), поэтому применяется классический кластер visual_composition, включающий чувство эстетики и композиции."
+          },
+          {
+            "action": "Собирать и структурировать",
+            "object": "статьи на сайт и простые посадочные страницы",
+            "context": "конструктор Tilda",
+            "cluster": "information_structuring",
+            "confidence": 0.8,
+            "reasoning": "Работа со сборкой контента в логичные блоки и разделы страницы — это организация информации в ясную структуру (information_structuring), без программирования и без AI-инструментов."
+          },
+          {
+            "action": "Публиковать и размещать",
+            "object": "контент и материалы",
+            "context": "Facebook, ВКонтакте, YouTube, Instagram",
+            "cluster": "audience_engagement",
+            "confidence": 0.93,
+            "reasoning": "Публикация и распространение контента в социальных каналах — прямое взаимодействие с аудиторией, ядро кластера audience_engagement."
+          },
+          {
+            "action": "Вести",
+            "object": "SMM-присутствие и контент-каналы проектов",
+            "context": "соцсети и Telegram-блог образовательных и маркетинговых проектов",
+            "cluster": "audience_engagement",
+            "confidence": 0.87,
+            "reasoning": "Опыт в SMM и работа с соцсетями/Telegram-блогом руководителя — это управление присутствием и взаимодействием с сообществом, что относится к audience_engagement."
+          },
+          {
+            "action": "Писать",
+            "object": "копирайтинг-тексты (сопроводительные, рекламные, вовлекающие)",
+            "context": "маркетинг и продвижение онлайн-проектов",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Копирайтинг прямо назван в требованиях и служит цели убеждения и влияния на читателя, что соответствует кластеру persuasive_communication."
+          },
+          {
+            "action": "Координировать",
+            "object": "онлайн-проекты и рабочий график руководителя",
+            "context": "удалённая мультизадачная работа, параллельные проекты",
+            "cluster": "project_coordination",
+            "confidence": 0.9,
+            "reasoning": "Управление проектами, планирование и организация графика руководителя — классическая область project_coordination."
+          },
+          {
+            "action": "Организовывать",
+            "object": "собственные процессы и задачи в систему",
+            "context": "требование «человек-система», системность и «всё по полочкам»",
+            "cluster": "project_coordination",
+            "confidence": 0.82,
+            "reasoning": "Системность и самоорганизация в условиях многозадачности — это организация работы и процессов, то есть project_coordination."
+          },
+          {
+            "action": "Находить решения",
+            "object": "поставленных задач",
+            "context": "самостоятельно и проактивно, без готовых инструкций",
+            "cluster": "creative_ideation",
+            "confidence": 0.7,
+            "reasoning": "Требуемая проактивность и «смекалка» предполагают генерацию вариантов решения нестандартных задач — ближайший кластер creative_ideation."
+          },
+          {
+            "action": "Работать",
+            "object": "с англоязычными источниками и материалами",
+            "context": "поиск данных и контента на английском языке",
+            "cluster": "research_and_analysis",
+            "confidence": 0.72,
+            "reasoning": "Английский язык заявлен как инструмент сбора информации из зарубежного интернета, поэтому навык отнесён к research_and_analysis."
+          },
+          {
+            "action": "Быстро осваивать",
+            "object": "новые программы и онлайн-тренинги",
+            "context": "обучение за счёт компании, готовность учиться с нуля",
+            "cluster": "needs_discovery",
+            "confidence": 0.45,
+            "reasoning": "Это мета-навык обучаемости, а не предметная компетенция из существующих кластеров (нельзя отнести ни к engineering, ни к ideation); фиксируем как отдельный домен для последующего уточнения онтологии."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM и ведение соцсетей (Facebook, ВКонтакте, YouTube, Instagram, Telegram)",
+            "копирайтинг и редактура вовлекающих текстов",
+            "графический дизайн в Canva / Figma, чувство композиции",
+            "сборка сайтов и лендингов в Tilda",
+            "управление онлайн-проектами и тайм-менеджмент руководителя",
+            "английский язык для поиска информации",
+            "тематики проектов: онлайн-курсы по медитации, женские ретриты, маркетинг и чат-боты, личный бренд",
+            "инструменты контроля времени и удалённой работы (Time Doctor)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_smm_05",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "SMM Manager (Social Media Strategist & Content Planner) — Reproductive Medicine / ART Domain",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Develop",
+            "object": "SMM strategies for multiple companies",
+            "context": "social media marketing for companies operating in assisted reproductive technologies (ART)",
+            "cluster": "audience_engagement",
+            "confidence": 0.93,
+            "reasoning": "Building a social media strategy is core SMM work: defining positioning, channels and interaction with the audience. This belongs to audience engagement (SMM/community management) rather than pure sales or ideation, because the deliverable is a channel-level audience strategy."
+          },
+          {
+            "action": "Realize/implement",
+            "object": "SMM strategy through channel placement of publications",
+            "context": "VK, Facebook, Instagram, Twitter accounts of ART clinics",
+            "cluster": "audience_engagement",
+            "confidence": 0.92,
+            "reasoning": "Execution of an SMM strategy via publishing and channel management on social platforms is the classic scope of audience engagement (SMM)."
+          },
+          {
+            "action": "Create and coordinate",
+            "object": "content plans (number, periodicity, topics, stylistics of publications)",
+            "context": "multi-brand content planning together with a content manager",
+            "cluster": "project_coordination",
+            "confidence": 0.88,
+            "reasoning": "A content plan is a scheduling and organization artifact — quantity, frequency, themes and timing across several companies. This is planning/management work, so project coordination is the right cluster."
+          },
+          {
+            "action": "Coordinate",
+            "object": "work with an in-house content manager and multiple brand stakeholders",
+            "context": "cross-functional content production for several companies",
+            "cluster": "project_coordination",
+            "confidence": 0.82,
+            "reasoning": "Aligning contributions of other roles and agreeing publication plans across several brands is coordination/organization work."
+          },
+          {
+            "action": "Write",
+            "object": "grammatical, clear and audience-oriented texts/posts",
+            "context": "social media copy for the target audience in the ART field",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Producing copy that is clear for the target audience and drives engagement is copywriting/influence work, which maps to persuasive communication."
+          },
+          {
+            "action": "Develop and implement",
+            "object": "social media campaigns (promos, contests, quizzes, special projects)",
+            "context": "engagement campaigns for ART clinics",
+            "cluster": "creative_ideation",
+            "confidence": 0.86,
+            "reasoning": "Designing campaign mechanics (contests, quizzes, special projects) is concept development, while implementation is handled in the audience-engagement units; the creative concept nucleus maps primarily to creative ideation."
+          },
+          {
+            "action": "Generate",
+            "object": "creative methods of attracting the target audience",
+            "context": "audience acquisition for social accounts in a sensitive medical niche",
+            "cluster": "creative_ideation",
+            "confidence": 0.9,
+            "reasoning": "The requirement explicitly asks for a 'creative approach in developing creative methods of attracting CA' — i.e. generating new engagement concepts, which is brainstorming/ideation."
+          },
+          {
+            "action": "Promote",
+            "object": "groups, projects and accounts",
+            "context": "VK, Facebook, Instagram, Twitter promotion mechanics",
+            "cluster": "audience_engagement",
+            "confidence": 0.88,
+            "reasoning": "Knowledge of platform-specific promotion principles and audience growth on four social networks is SMM platform expertise, belonging to audience engagement."
+          },
+          {
+            "action": "Analyze",
+            "object": "effectiveness of advertising campaigns",
+            "context": "using analytics tools chosen by the specialist",
+            "cluster": "data_analysis",
+            "confidence": 0.9,
+            "reasoning": "Measuring campaign performance with analytical tools is metric-driven work — data analysis rather than research in the qualitative sense."
+          },
+          {
+            "action": "Analyze",
+            "object": "competitors in the SMM field",
+            "context": "competitive landscape monitoring in the ART sector",
+            "cluster": "research_and_analysis",
+            "confidence": 0.88,
+            "reasoning": "Competitive research and insight extraction from the market is information gathering and analysis, mapping to research and analysis."
+          },
+          {
+            "action": "Interact and communicate",
+            "object": "partners, influencers and owners of groups/accounts",
+            "context": "partner and influencer relations for social promotion",
+            "cluster": "persuasive_communication",
+            "confidence": 0.74,
+            "reasoning": "Negotiating placements and maintaining influence-driven partnerships (influencers, group owners) is external relationship/influence communication, best mapped to persuasive communication rather than internal audience engagement."
+          },
+          {
+            "action": "Design",
+            "object": "visual assets (post graphics, layouts)",
+            "context": "Adobe Photoshop, with Illustrator (\"AI\") or CorelDRAW as a plus",
+            "cluster": "visual_composition",
+            "confidence": 0.82,
+            "reasoning": "This is traditional graphic design work. Important note: in this posting 'AI' refers to Adobe Illustrator, not generative AI, so the ai_ clusters do not apply and visual composition is correct."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Assisted reproductive technologies (ART / ВРТ): IVF (ЭКО), surrogacy, surrogate mother, oocyte donation — required terminology and sensitivity awareness",
+            "Sensitive/problematic content marketing in healthcare (ethical and legal restrictions on medical advertising)",
+            "Social platform specifics: VK, Facebook, Instagram, Twitter promotion rules and formats",
+            "Russian (native-level, excellent) and English Upper-Intermediate for influencer/partner communication and platform documentation",
+            "Adobe Photoshop (confident), Adobe Illustrator or CorelDRAW (welcomed)",
+            "SMM analytics tools (choice of tool left to the specialist)",
+            "2+ years as SMM manager with documented successful cases"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_smm_06",
+      "domain": "smm_content",
+      "profile": {
+        "specialty_title": "SMM Manager (Instagram, fashion/apparel)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Manage",
+            "object": "Instagram account / project",
+            "context": "SMM for a clothing brand",
+            "cluster": "audience_engagement",
+            "confidence": 0.93,
+            "reasoning": "Owning and running a social media account end-to-end is core social media management and community-facing work, which maps directly to audience_engagement rather than to production or analytical clusters."
+          },
+          {
+            "action": "Develop",
+            "object": "content plan and thematic rubrics",
+            "context": "account content planning",
+            "cluster": "information_structuring",
+            "confidence": 0.82,
+            "reasoning": "Building a content plan with rubrics means organizing topics, formats and posting cadence into a clear, reusable structure — a structuring task rather than pure ideation."
+          },
+          {
+            "action": "Engage",
+            "object": "subscribers (answer questions, handle comments)",
+            "context": "community management in Instagram",
+            "cluster": "audience_engagement",
+            "confidence": 0.95,
+            "reasoning": "Direct two-way interaction with the audience — commenting, replying, moderating — is the definition of community management, i.e. audience_engagement."
+          },
+          {
+            "action": "Coordinate",
+            "object": "bloggers / influencers",
+            "context": "influencer collaborations for brand promotion",
+            "cluster": "audience_engagement",
+            "confidence": 0.78,
+            "reasoning": "Working with bloggers is social relationship building and outreach inside social platforms; it is not sales copywriting nor analytics, so audience_engagement fits best."
+          },
+          {
+            "action": "Develop",
+            "object": "account growth strategy",
+            "context": "brand promotion strategy",
+            "cluster": "creative_ideation",
+            "confidence": 0.68,
+            "reasoning": "Designing a development strategy is concept-level direction-setting for the channel; the creative_ideation cluster covers concept development, and no dedicated strategy cluster exists in the ontology."
+          },
+          {
+            "action": "Organize and run",
+            "object": "advertising campaigns",
+            "context": "paid promotion of the account",
+            "cluster": "persuasive_communication",
+            "confidence": 0.66,
+            "reasoning": "Advertising campaign planning and execution is about influencing and converting an audience; among the available clusters this aligns closest with persuasive_communication (persuasion/influence), with project coordination as a secondary aspect."
+          },
+          {
+            "action": "Analyze",
+            "object": "competitors and market novelties",
+            "context": "market research for promotion",
+            "cluster": "research_and_analysis",
+            "confidence": 0.9,
+            "reasoning": "Competitor and market scanning is data gathering plus insight extraction for decision-making — a textbook research_and_analysis capability."
+          },
+          {
+            "action": "Write",
+            "object": "post texts and captions",
+            "context": "brand content for Instagram",
+            "cluster": "persuasive_communication",
+            "confidence": 0.74,
+            "reasoning": "Writing promotional post copy is copywriting aimed at engaging and converting readers; it sits in persuasive_communication, with storytelling as a possible secondary element."
+          },
+          {
+            "action": "Produce and publish",
+            "object": "stories and posts (visual preparation)",
+            "context": "Instagram content publishing",
+            "cluster": "visual_composition",
+            "confidence": 0.72,
+            "reasoning": "Preparing and laying out stories/posts involves visual design and composition of non-AI, traditional graphics, which is exactly visual_composition; no generative AI tools are mentioned."
+          },
+          {
+            "action": "Apply",
+            "object": "brand positioning and promotion principles",
+            "context": "brand building for a clothing label",
+            "cluster": "persuasive_communication",
+            "confidence": 0.65,
+            "reasoning": "Understanding a brand and driving its promotion is about shaping perception and influencing the target audience — an influence/marketing capability closest to persuasive_communication."
+          },
+          {
+            "action": "Demonstrate",
+            "object": "sense of taste and style",
+            "context": "fashion/apparel visual aesthetics",
+            "cluster": "visual_composition",
+            "confidence": 0.6,
+            "reasoning": "Aesthetic judgement in a clothing brand context is visual-artistic sensibility, which belongs to visual_composition."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM and Instagram platform mechanics",
+            "Fashion / apparel marketing and styling aesthetics",
+            "Brand building and promotion",
+            "Content planning and thematic rubric design",
+            "Influencer (blogger) collaboration",
+            "Paid advertising campaigns",
+            "Competitor and market analysis",
+            "Russian-language copywriting and literacy standards",
+            "Portfolio / case-study evidence of prior SMM results"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_1c_01",
+      "domain": "1c_erp",
+      "profile": {
+        "specialty_title": "1C:CRM Разработчик (финтех, интеграции)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать",
+            "object": "механизмы учета",
+            "context": "1С:CRM в составе федеральной финтех-платформы",
+            "cluster": "needs_discovery",
+            "confidence": 0.85,
+            "reasoning": "Разработка на 1С:CRM — специализированный стек корпоративных учётных систем. Ни один из активных кластеров не покрывает 1С-разработку (ни ai_engineering, ни technical_problem_solving не описывают предметную область учетных механизмов и конфигурацию 1С), поэтому фиксирую как новый домен для расширения онтологии."
+          },
+          {
+            "action": "Внедрять и поддерживать",
+            "object": "механизмы учета",
+            "context": "эксплуатация и доработка 1С:CRM 3.0",
+            "cluster": "needs_discovery",
+            "confidence": 0.8,
+            "reasoning": "Внедрение и сопровождение учетных механизмов неразрывно связаны с 1С-платформой (БСП, типовая конфигурация). Кластер отсутствует, поэтому needs_discovery; сопровождение не сводится к общему техническому troubleshoot, а требует знания конкретной платформы."
+          },
+          {
+            "action": "Интегрировать",
+            "object": "механизмы учета с другими информационными системами через брокер RabbitMQ",
+            "context": "обмен данными между 1С:CRM и внешними сервисами",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.65,
+            "reasoning": "Ядро задачи — проектирование и отладка обмена сообщениями через RabbitMQ: очереди, контракты, обработка ошибок. Это инженерная интеграционная работа, а не AI-задача, поэтому кластер technical_problem_solving допустим (запрет на него касается только AI-драйверных задач)."
+          },
+          {
+            "action": "Писать и оптимизировать",
+            "object": "запросы на языке 1С, схемы СКД и правила RLS",
+            "context": "выборка и разграничение данных в 1С:CRM",
+            "cluster": "needs_discovery",
+            "confidence": 0.6,
+            "reasoning": "Язык запросов 1С, система компоновки данных и RLS — платформо-специфичный язык работы с данными, отсутствующий в активных кластерах. Частично пересекается с data_analysis/information_structuring, но там речь о метриках и структурировании, а не о платформенных механизмах доступа, поэтому needs_discovery."
+          },
+          {
+            "action": "Интегрировать",
+            "object": "1С со сторонними сервисами",
+            "context": "внешние интеграции корпоративных систем",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.65,
+            "reasoning": "Интеграция со сторонними сервисами — типовое техническое проектирование, отладка протоколов и обмена; ближе всего к инженерному решению технических задач."
+          },
+          {
+            "action": "Применять",
+            "object": "механизмы и типовую конфигурацию 1С:CRM 3.0, БСП",
+            "context": "разработка внутри существующей корпоративной платформы",
+            "cluster": "needs_discovery",
+            "confidence": 0.75,
+            "reasoning": "Знание типовой конфигурации и библиотеки стандартных подсистем — отдельная платформенная компетенция, не представленная в онтологии; это не общее администрирование/координация и не ИИ."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С:Предприятие, платформа и основные механизмы",
+            "1С:CRM 3.0 (типовая конфигурация)",
+            "Язык запросов 1С",
+            "СКД — система компоновки данных",
+            "БСП — библиотека стандартных подсистем",
+            "RLS — разграничение доступа на уровне записей",
+            "RabbitMQ и интеграционные обмены",
+            "Интеграция 1С со сторонними сервисами",
+            "Финтех-сервисы федерального уровня",
+            "Учетные механизмы в CRM-контуре"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_1c_02",
+      "domain": "1c_erp",
+      "profile": {
+        "specialty_title": "1С-разработчик / интегратор данных для BI (Power BI)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать",
+            "object": "выгрузки данных из 1С в базу данных",
+            "context": "проект внедрения Power BI для маркетплейсов",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Задача — инженерная разработка механизмов экспорта данных из учётной системы 1С в БД. Это классическая техническая разработка и интеграция без применения генеративного ИИ, поэтому кластер technical_problem_solving подходит точнее всего."
+          },
+          {
+            "action": "Внедрять",
+            "object": "отчётность и дашборды Power BI",
+            "context": "аналитика продаж на маркетплейсах",
+            "cluster": "data_analysis",
+            "confidence": 0.88,
+            "reasoning": "Power BI — инструмент бизнес-аналитики, работа с метриками и отчётностью. Кластер data_analysis охватывает работу с числами и показателями; генеративный ИИ здесь не задействован."
+          },
+          {
+            "action": "Проектировать",
+            "object": "структуру данных и модель хранения",
+            "context": "подготовка данных для BI-аналитики",
+            "cluster": "information_structuring",
+            "confidence": 0.78,
+            "reasoning": "Перенос данных из 1С в БД требует организации и нормализации структур данных для последующего анализа — это прямое соответствие кластеру information_structuring."
+          },
+          {
+            "action": "Настраивать",
+            "object": "интеграционные обмены и подключения к БД",
+            "context": "связка 1С ↔ база данных ↔ Power BI",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "Настройка обменов между системами и устранение технических сбоев при передаче данных — инженерная задача диагностики и конфигурирования, без AI-компоненты."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С:Предприятие (конфигурации, запросы, обмены данными)",
+            "Power BI (модели данных, отчёты, дашборды)",
+            "Базы данных и SQL",
+            "ETL-процессы и интеграция систем",
+            "Аналитика маркетплейсов (Wildberries, Ozon и др.)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_1c_03",
+      "domain": "1c_erp",
+      "profile": {
+        "specialty_title": "1C Developer / Программист 1С (ERP-интеграция и доработка типовых конфигураций)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "maintain",
+            "object": "existing 1C:Enterprise solutions (УТ 11, БП)",
+            "context": "support and enhancement of a live 1C ERP platform for a 450-person veterinary/retail/pharma group",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.93,
+            "reasoning": "Ongoing support and code rework of an ERP system is classic engineering troubleshooting and maintenance of non-AI software, so technical_problem_solving is the correct cluster (no generative AI involved, so no ai_engineering)."
+          },
+          {
+            "action": "implement",
+            "object": "1C solutions end-to-end (rollout and support)",
+            "context": "full-cycle implementation of 1C configurations across clinics, pharmacies, warehouses and e-commerce",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "End-to-end technical implementation/deployment of ERP systems belongs to engineering problem solving; project_coordination could partially apply, but the core object is a technical system rollout."
+          },
+          {
+            "action": "build",
+            "object": "reports, data-processing routines (обработки) and printed forms",
+            "context": "1C configuration development for business reporting needs",
+            "cluster": "information_structuring",
+            "confidence": 0.82,
+            "reasoning": "Creating reports and printable output means organizing complex business data into clear, consumable structures; information_structuring fits better than data_analysis because the deliverable is structured output rather than metric interpretation."
+          },
+          {
+            "action": "modify",
+            "object": "configuration functionality (доработка функционала конфигурации)",
+            "context": "customizing typical 1C configurations to fit business processes",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.92,
+            "reasoning": "Extending and altering configuration code is software engineering/troubleshooting work on a non-AI platform."
+          },
+          {
+            "action": "configure",
+            "object": "user roles and access permissions",
+            "context": "role-based access control administration in 1C",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.88,
+            "reasoning": "Setting up role separation and permission boundaries is a system configuration/administration task requiring technical accuracy and troubleshooting of access conflicts."
+          },
+          {
+            "action": "connect_and_configure",
+            "object": "retail/trade hardware (торговое оборудование: fiscal printers, scanners, scales, terminals)",
+            "context": "1C integration with point-of-sale and warehouse equipment",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Driver installation, device integration and diagnostic troubleshooting of hardware-software links is hands-on engineering work, not AI-driven."
+          },
+          {
+            "action": "design_and_configure",
+            "object": "data exports and exchanges between 1C configurations and external services",
+            "context": "system integration: synchronization, uploads, API/service data interchange",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.88,
+            "reasoning": "Building reliable data-exchange mechanisms and diagnosing sync failures is integration engineering and technical problem solving; no AI/LLM components are specified."
+          },
+          {
+            "action": "write_and_optimize",
+            "object": "complex 1C queries (запросы) and existing query performance",
+            "context": "database query development and performance tuning on 1C 8.3",
+            "cluster": "data_analysis",
+            "confidence": 0.72,
+            "reasoning": "Constructing complex queries and optimizing them is working with data retrieval logic and metrics at the database level; the cluster covers working with numbers/data, though it leans technical — data_analysis is the closest fit for query-level data work."
+          },
+          {
+            "action": "analyze_and_refactor",
+            "object": "third-party/unfamiliar source code in 1C 8.3",
+            "context": "understanding and safely modifying legacy or inherited code",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.91,
+            "reasoning": "Reading and refactoring someone else's code is pure software engineering and diagnostic work."
+          },
+          {
+            "action": "apply",
+            "object": "domain knowledge of typical 1C configurations (УТ 11, БП; ЗУП as plus)",
+            "context": "1C 8.3 platform and configuration architecture expertise",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.78,
+            "reasoning": "Configuration-specific technical knowledge underpins nearly all listed tasks; it is the technical foundation of the role rather than a separate capability domain."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C:Enterprise 8.3 built-in language",
+            "1C:Trade Management 11 (УТ 11)",
+            "1C:Accounting (БП)",
+            "1C:Payroll and HR (ЗУП) — nice to have",
+            "Retail/POS and trade hardware integration",
+            "Role-based access control (RBAC) in 1C",
+            "Data exchange and integration with external services",
+            "Veterinary/retail/pharmacy/e-commerce business domain (GLOBALVET)",
+            "Legacy code reading and optimization",
+            "Query optimization and database performance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_1c_04",
+      "domain": "1c_erp",
+      "profile": {
+        "specialty_title": "Специалист по сопровождению и развитию 1С: разработчик / программист / консультант / администратор ИС / системный аналитик (1С:ERP, ЗУП, УПП, Бухгалтерия; уровень middle+)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать и дорабатывать",
+            "object": "конфигурации и внешние обработки 1С (1С:ERP Управление предприятием, 1С:ЗУП 3.1 КОРП, 1С:УПП, 1С:Бухгалтерия предприятия 3.0, 1С:УАТ, 1С:Управление холдингом)",
+            "context": "сопровождение и развитие корпоративных учётных систем нефтесервисной компании",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.88,
+            "reasoning": "Разработка на платформе 1С — классическая инженерная/программная задача без применения генеративного ИИ, поэтому кластеры ai_engineering и ai_automation_lowcode неприменимы (критическое правило актуально только для AI-задач); ближайший релевантный кластер — technical_problem_solving."
+          },
+          {
+            "action": "Сопровождать и поддерживать",
+            "object": "информационные системы 1С и их пользователей (линии поддержки, инциденты, регламентные работы по 1С:ITIL, 1С:ТОиР)",
+            "context": "эксплуатация 1С-ландшафта предприятия, опыт сопровождения 1С обязателен",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.84,
+            "reasoning": "Сопровождение ИС — диагностика и устранение технических сбоев в эксплуатируемых системах; это инженерный troubleshooting, а не работа с генеративным ИИ."
+          },
+          {
+            "action": "Администрировать",
+            "object": "информационные системы 1С, серверы 1С и СУБД (резервирование, производительность, обновления, права доступа)",
+            "context": "ИТ-инфраструктура корпоративных учётных систем",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "Администрирование серверной части и СУБД — инфраструктурная техническая экспертиза; термин 'Администратор ИС 1С и СУБД' прямо указывает на техническую эксплуатацию, а не на AI-инструменты."
+          },
+          {
+            "action": "Консультировать",
+            "object": "пользователей и заказчиков по типовым решениям, конфигурациям и методическим материалам фирмы 1С",
+            "context": "функциональное консультирование по внедрению и сопровождению 1С (роль 'Консультант 1С')",
+            "cluster": "needs_discovery",
+            "confidence": 0.55,
+            "reasoning": "Функциональный консалтинг по методологии типовых решений 1С (перенос методологии учёта в настройки системы и обучение пользователей) не покрывается ни technical_problem_solving (это не отладка), ни information_structuring (это не структурирование данных), ни persuasive_communication. Рекомендуется добавить кластер вида 'erp_functional_consulting'."
+          },
+          {
+            "action": "Анализировать",
+            "object": "бизнес-процессы, требования заказчика и предметную область (производственный учёт, логистика/торговля/склад, расчёт зарплаты и кадры, бухгалтерский и налоговый учёт, бюджетирование, казначейство)",
+            "context": "системная аналитика и предпроектное обследование в 1С-проектах (роль 'Руководитель отдела системной аналитики')",
+            "cluster": "research_and_analysis",
+            "confidence": 0.8,
+            "reasoning": "Сбор информации о процессах и извлечение инсайтов для постановки требований — это качественный анализ (не работа с числовыми метриками), поэтому research_and_analysis, а не data_analysis."
+          },
+          {
+            "action": "Формализовывать",
+            "object": "требования, постановки задач и технические задания в структурированные спецификации и модели",
+            "context": "документирование и передача требований в разработку 1С",
+            "cluster": "information_structuring",
+            "confidence": 0.78,
+            "reasoning": "Превращение разрозненной информации в чёткие структуры (ФТ, схемы процессов, ТЗ) — прямое назначение кластера information_structuring."
+          },
+          {
+            "action": "Руководить",
+            "object": "группой сопровождения 1С, отделом разработки и отделом системной аналитики (постановка задач, распределение ресурсов, контроль сроков)",
+            "context": "управление ИТ-подразделением сервисной компании",
+            "cluster": "project_coordination",
+            "confidence": 0.86,
+            "reasoning": "Три из семи указанных вакансий — руководящие; планирование, организация и контроль работы команды относятся к management/организационному кластеру project_coordination."
+          },
+          {
+            "action": "Применять",
+            "object": "знания предметных областей учёта и управления (производственный учёт, логистика/торговля/склад, расчёт зарплаты и кадровый учёт, бухгалтерский и налоговый учёт, бюджетирование, казначейство)",
+            "context": "функциональная экспертиза, обязательная для аналитиков и консультантов 1С",
+            "cluster": "needs_discovery",
+            "confidence": 0.5,
+            "reasoning": "Это специализированная учётно-финансовая и производственная доменная экспертиза. data_analysis описывает работу с числами и метриками, а не знание методологии учёта и регуляторики, поэтому домен выносится как needs_discovery (кандидат на отдельный кластер 'enterprise_accounting_domain')."
+          },
+          {
+            "action": "Обеспечивать",
+            "object": "соответствие внедренных решений типовым конфигурациям и методическим рекомендациям фирмы 1С, включая обновления и совместимость",
+            "context": "поддержка жизненного цикла 1С-решений в корпоративном контуре",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.72,
+            "reasoning": "Сопровождение обновлений и контроль совместимости конфигураций — техническая экспертиза по платформе 1С; AI-кластеры не применимы, так как генеративные модели в задачах не используются."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С:ERP Управление предприятием",
+            "1С:Документооборот",
+            "1С:УАТ",
+            "1С:Управление холдингом",
+            "1С:ЗУП 3.1 (КОРП)",
+            "1С:ЗУП 2.5",
+            "1С:Бухгалтерия предприятия 3.0 (КОРП)",
+            "1С:Бухгалтерия предприятия 2.0",
+            "1С:УПП",
+            "1С:ITIL",
+            "1С:ТОиР",
+            "СУБД и администрирование серверов 1С",
+            "производственный учёт",
+            "логистика / торговля / склад",
+            "расчёт заработной платы и кадровый учёт",
+            "бухгалтерский и налоговый учёт",
+            "бюджетирование",
+            "казначейство",
+            "нефтесервисная отрасль"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_01",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Web Developer (PHP / 1C-Bitrix) — Legacy Platform Refactoring & Integration",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Develop",
+            "object": "internal company services and web portal functionality",
+            "context": "PHP / 1C-Bitrix backend web development",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.88,
+            "reasoning": "Classic software engineering work with code, infrastructure and defects; no generative AI involved, so the engineering/troubleshooting cluster is the right home for hands-on backend development."
+          },
+          {
+            "action": "Refactor",
+            "object": "a large legacy website (2M+ monthly visits) into an architecturally separated microservices application",
+            "context": "legacy modernization / system architecture",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.87,
+            "reasoning": "Decomposing a monolith into microservices is deep engineering problem solving; the candidate must resolve architectural constraints, so technical_problem_solving applies."
+          },
+          {
+            "action": "Integrate",
+            "object": "third-party services via API (Google API, Yandex API, ElasticMail, Telphin, ModulKassa, ClickMeeting; analytics, CDP, event streaming, marketing automation, payments, surveys)",
+            "context": "web application integrations",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Integration work is protocol/API engineering and debugging. Despite marketing/analytics endpoints, the capability is building and troubleshooting technical connectors, not marketing or AI creation."
+          },
+          {
+            "action": "Write",
+            "object": "database queries with joins and index-aware optimization",
+            "context": "SQL / database work",
+            "cluster": "data_analysis",
+            "confidence": 0.6,
+            "reasoning": "SQL query authoring is direct data manipulation and extraction, which fits the data cluster better than any other; confidence is moderate because the role does not involve metric/BI analysis per se."
+          },
+          {
+            "action": "Design",
+            "object": "database structure and indexing strategy",
+            "context": "data modeling for portal services",
+            "cluster": "information_structuring",
+            "confidence": 0.62,
+            "reasoning": "Deciding table structure and indexes is organizing complex data into clear, queryable structures — the defining trait of information_structuring."
+          },
+          {
+            "action": "Develop",
+            "object": "client-side functionality in JavaScript/jQuery and Vue/Nuxt components",
+            "context": "web frontend development",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.82,
+            "reasoning": "Writing application logic and integrating third-party JS libraries is software engineering, not traditional visual art, so the technical cluster is appropriate."
+          },
+          {
+            "action": "Mark up",
+            "object": "page templates using HTML, CSS and Bootstrap",
+            "context": "responsive web layout",
+            "cluster": "visual_composition",
+            "confidence": 0.58,
+            "reasoning": "Markup implements the visual layer (grid, typography, layout) of a design — closest match is visual_composition; not an AI task, so the restriction on this cluster does not apply. Moderate confidence since it is production code rather than pure design."
+          },
+          {
+            "action": "Ensure",
+            "object": "protection against XSS, SQL injection, CSRF and MITM vulnerabilities",
+            "context": "web application security",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "Vulnerability mitigation is a technical engineering discipline — auditing code and hardening infrastructure. No generative AI aspect."
+          },
+          {
+            "action": "Diagnose and fix",
+            "object": "bugs, defects and localization of failures",
+            "context": "maintenance and support",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "'Локализация и устранение ошибок' means reproducing, locating and eliminating defects — quintessential technical troubleshooting."
+          },
+          {
+            "action": "Operate",
+            "object": "Linux console to search, parse and analyze log files",
+            "context": "infrastructure troubleshooting",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.84,
+            "reasoning": "Command-line log investigation is hands-on systems troubleshooting; no AI tools mentioned, so the engineering cluster is used."
+          },
+          {
+            "action": "Use",
+            "object": "Git for version control and code collaboration",
+            "context": "development workflow",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.7,
+            "reasoning": "Version control is part of the software delivery toolchain and engineering practice, not a management or data-domain skill."
+          },
+          {
+            "action": "Work within",
+            "object": "1C-Bitrix platform architecture",
+            "context": "CMS/platform-specific development",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "Knowledge of a specific CMS architecture is technical platform expertise applied to implementation and debugging."
+          },
+          {
+            "action": "Use",
+            "object": "Sphinx search and Redis caching",
+            "context": "performance and search infrastructure",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.8,
+            "reasoning": "Search indexing and caching configuration is infrastructure engineering; these are 'nice to have' technologies the candidate must be able to operate."
+          },
+          {
+            "action": "Process",
+            "object": "tasks through the internal ticket system",
+            "context": "task tracking and workflow organization",
+            "cluster": "project_coordination",
+            "confidence": 0.6,
+            "reasoning": "Working a ticket queue is organizing and prioritizing own work within an established process, which is coordination/management rather than pure engineering."
+          },
+          {
+            "action": "Support",
+            "object": "employees in using portal functionality",
+            "context": "internal user enablement",
+            "cluster": "project_coordination",
+            "confidence": 0.5,
+            "reasoning": "This is internal user consultation and request handling — organizational support of colleagues rather than external community/SMM engagement, so project_coordination fits better than audience_engagement. Lower confidence as it is a minor, support-type duty."
+          },
+          {
+            "action": "Own",
+            "object": "large refactoring workstreams with autonomy while leveraging senior colleagues' input",
+            "context": "senior-level project delivery",
+            "cluster": "project_coordination",
+            "confidence": 0.55,
+            "reasoning": "The posting explicitly demands autonomy in complex projects, i.e. self-directed planning and coordination of one's own workstream within a team."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "PHP (server-side web development)",
+            "1C-Bitrix architecture",
+            "JavaScript, jQuery, Vue, Nuxt",
+            "HTML, CSS, Bootstrap markup",
+            "SQL: joins, indexes, query optimization",
+            "Git version control workflow",
+            "Web security: XSS, SQL injection, CSRF, MITM",
+            "REST/API integrations (Google API, Yandex API, ElasticMail, Telphin, ModulKassa, ClickMeeting)",
+            "Microservices architecture design",
+            "Event streaming platforms, CDP, marketing automation integrations",
+            "Sphinx search engine",
+            "Redis caching",
+            "Linux console and log parsing",
+            "Internal ticket system / support workflow",
+            "1C platform project services ecosystem (Infostart)",
+            "SEO/analytics-adjacent traffic context (2M+ monthly visits portal)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_02",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Full-Stack PHP/Bitrix Web Developer (AI-Integrated Marketplace Solutions)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "develop",
+            "object": "modules, components and solutions for the 1C-Bitrix marketplace platform",
+            "context": "full-stack web development for a production-focused B2B marketplace product",
+            "cluster": "ai_engineering",
+            "confidence": 0.85,
+            "reasoning": "Core engineering work on a product explicitly built with neural-network integration and process automation, i.e. software development in an AI/ML-enabled product context; the CRITICAL RULE pushes AI-involving development to the ai_* clusters rather than generic technical_problem_solving."
+          },
+          {
+            "action": "integrate",
+            "object": "neural networks and external services via API",
+            "context": "embedding AI capabilities and third-party services into a Bitrix-based marketplace solution",
+            "cluster": "ai_engineering",
+            "confidence": 0.9,
+            "reasoning": "Directly involves wiring external APIs and neural-network/LLM services into production code, which matches 'LLM API integration' and AI-adjacent solution engineering rather than low-code no-code tooling."
+          },
+          {
+            "action": "automate",
+            "object": "business and marketplace processes",
+            "context": "streamlining workflows inside the 1C-Bitrix marketplace solution",
+            "cluster": "ai_automation_lowcode",
+            "confidence": 0.7,
+            "reasoning": "Process automation inside Bitrix typically uses workflow/bot/agent-style tooling; even though implemented by a developer, the capability of building automated pipelines and bots maps to the low-code automation cluster."
+          },
+          {
+            "action": "build",
+            "object": "e-commerce online stores on 1C-Bitrix",
+            "context": "commercial web development for client online stores",
+            "cluster": "ai_engineering",
+            "confidence": 0.72,
+            "reasoning": "Full-stack software delivery within the same AI-enabled Bitrix studio stack; treated as AI-engineering-adjacent development rather than pure troubleshooting so as not to misclassify AI-driven deliverables."
+          },
+          {
+            "action": "write",
+            "object": "clean, well-structured PHP/JS/HTML+CSS code",
+            "context": "full-stack coding standards and code quality focus",
+            "cluster": "ai_engineering",
+            "confidence": 0.65,
+            "reasoning": "Code authoring is the same software-engineering capability as module development; kept in the ai_engineering cluster because the codebase integrates neural networks, avoiding the prohibited 'technical_problem_solving' label for AI-driven work."
+          },
+          {
+            "action": "implement",
+            "object": "front-end markup and scripts (HTML, CSS, JavaScript)",
+            "context": "Bitrix templates, interface components and ongoing developer growth",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.68,
+            "reasoning": "This is plain non-AI web/front-end engineering and implementation work, not generative visual design, so the engineering/troubleshooting cluster applies; no ai_* cluster is warranted since no neural tooling is involved in markup."
+          },
+          {
+            "action": "support",
+            "object": "existing sites, solutions, modules and components",
+            "context": "ongoing maintenance and evolution of live client systems",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.75,
+            "reasoning": "Maintenance and issue remediation on existing codebases are engineering troubleshooting activities; sustained improvement of live systems fits this cluster."
+          },
+          {
+            "action": "research and adopt",
+            "object": "new programming technologies and AI tooling",
+            "context": "continuous learning and technology adoption required by the role",
+            "cluster": "research_and_analysis",
+            "confidence": 0.78,
+            "reasoning": "Studying and evaluating emerging technologies to bring them into the stack is an information-gathering and evaluation (research) activity rather than hands-on engineering itself."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "PHP (1+ year of web development experience)",
+            "1C-Bitrix CMS/framework: modules, components, marketplace solutions",
+            "HTML/CSS/JavaScript front-end implementation",
+            "REST/API integration of external services",
+            "Neural network / LLM service integration into web products",
+            "Process automation in web solutions",
+            "E-commerce and B2B marketplace product patterns for production companies",
+            "Clean, structured code practices and quality-focused delivery"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_03",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Middle+ 1C-Bitrix Backend Developer (Web Production)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Develop",
+            "object": "web projects of varying complexity on CMS 1C-Bitrix",
+            "context": "custom web production: e-commerce stores, financial services",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.95,
+            "reasoning": "Core backend/full-stack software development (PHP/MySQL) on a CMS — traditional engineering work, not AI-driven, so the engineering/troubleshooting cluster applies."
+          },
+          {
+            "action": "Support and maintain",
+            "object": "existing client web projects over multi-year engagements",
+            "context": "agency support contracts, long-term client relationships",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Legacy system maintenance and incident fixes are technical engineering activities."
+          },
+          {
+            "action": "Refactor",
+            "object": "legacy codebase",
+            "context": "inherited projects taken over for support",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Code refactoring is a purely technical engineering task."
+          },
+          {
+            "action": "Optimize",
+            "object": "project performance under high load",
+            "context": "promo sites for large-scale campaigns such as Black Friday",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.92,
+            "reasoning": "High-load performance tuning (caching, query optimization, infrastructure) is technical troubleshooting/engineering rather than analytics."
+          },
+          {
+            "action": "Program",
+            "object": "in PHP, MySQL, HTML/CSS and JavaScript",
+            "context": "full stack of tasks required by Bitrix-based projects",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.95,
+            "reasoning": "General-purpose programming and markup skills are technical engineering capabilities."
+          },
+          {
+            "action": "Build custom components using the 1C-Bitrix API",
+            "object": "Bitrix modules/components",
+            "context": "project-specific functionality beyond standard ready-made components",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.93,
+            "reasoning": "API integration and custom module development is software engineering, not AI work."
+          },
+          {
+            "action": "Apply",
+            "object": "object-oriented programming principles",
+            "context": "new projects and existing-project support",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "OOP is a core software engineering methodology."
+          },
+          {
+            "action": "Use",
+            "object": "Git version control",
+            "context": "team-based web development",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.85,
+            "reasoning": "Version control workflow is part of standard engineering practice."
+          },
+          {
+            "action": "Present",
+            "object": "best completed 1C-Bitrix projects and a sample custom component",
+            "context": "candidate evaluation / hiring process",
+            "cluster": "persuasive_communication",
+            "confidence": 0.5,
+            "reasoning": "The requirement to showcase a portfolio serves to influence the hiring decision and demonstrate track record; this is self-presentation/influence rather than a technical skill."
+          },
+          {
+            "action": "Coordinate",
+            "object": "ongoing support requests and long-running client engagements",
+            "context": "web production agency serving large corporate clients",
+            "cluster": "project_coordination",
+            "confidence": 0.55,
+            "reasoning": "Multi-year support work with repeated client orders implies organizing tasks and priorities across engagements."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C-Bitrix CMS",
+            "PHP",
+            "MySQL",
+            "HTML/CSS",
+            "JavaScript",
+            "OOP",
+            "Git",
+            "Bitrix API and custom component development",
+            "high-load performance optimization",
+            "e-commerce and financial web services",
+            "agency support/outstaff workflow with enterprise clients",
+            "refactoring of legacy codebases"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_04",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "1С-Битрикс разработчик (контрактор) — разработка и доработка сайтов",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать",
+            "object": "страницы сайта (лендинги, типовые, архив/детальная) на 1С-Битрикс",
+            "context": "веб-разработка на CMS 1С-Битрикс для маркетингового агентства",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.93,
+            "reasoning": "Это классическая инженерная задача разработки под CMS: работа с инфоблоками, шаблонами, структурой сайта. Не связано с генеративным AI, поэтому не ai-кластер; не про визуальный арт — выбор technical_problem_solving."
+          },
+          {
+            "action": "Реализовывать",
+            "object": "чистую адаптивную верстку страниц",
+            "context": "frontend-верстка по макетам для сайтов на Битриксе",
+            "cluster": "visual_composition",
+            "confidence": 0.68,
+            "reasoning": "Адаптивная верстка — это перевод визуального дизайна в экранные сетки, отступы, типографику и адаптивные состояния; ближе всего к визуальной композиции (layout/design implementation), а не к AI-генерации."
+          },
+          {
+            "action": "Собирать",
+            "object": "блоки и секции страниц из готовых и кастомных компонентов (D7), шаблонов и редактируемых областей",
+            "context": "компонентная разработка и настройка шаблона сайта 1С-Битрикс",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Работа с D7 API, кастомными компонентами и шаблонами — программирование и техническая отладка интеграции блоков в CMS."
+          },
+          {
+            "action": "Наполнять",
+            "object": "контент страниц: тексты, изображения, формы, карточки услуг/товаров",
+            "context": "контент-менеджмент сайта и структурирование разделов",
+            "cluster": "information_structuring",
+            "confidence": 0.72,
+            "reasoning": "Задача предполагает размещение и организацию контента по структуре разделов и карточек (инфоблоки, свойства, рубрикация) — это структурирование информации, а не создание дизайна или AI-генерация."
+          },
+          {
+            "action": "Выполнять",
+            "object": "базовую SEO-подготовку страниц (метатеги, заголовки, структура)",
+            "context": "поисковая оптимизация разрабатываемых сайтов",
+            "cluster": "research_and_analysis",
+            "confidence": 0.62,
+            "reasoning": "Базовая SEO-подготовка требует сбора семантики и анализа выдачи/конкурентов перед оптимизацией on-page метаданных; основа — исследование и извлечение инсайтов."
+          },
+          {
+            "action": "Настраивать",
+            "object": "формы и события для аналитики и сквозной отчетности",
+            "context": "веб-аналитика, цели и трекинг событий (например, dataLayer/цели)",
+            "cluster": "data_analysis",
+            "confidence": 0.7,
+            "reasoning": "Настройка передачи событий и сквозной отчетности — это создание инфраструктуры измерения метрик (конверсии, источники, цели), что относится к работе с данными и метриками."
+          },
+          {
+            "action": "Разрабатывать и подключать",
+            "object": "веб-формы и обработчики событий",
+            "context": "функциональность сбора заявок на сайте",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.78,
+            "reasoning": "Формы, обработчики и события — прикладная техническая реализация на стороне CMS; инженерная задача."
+          },
+          {
+            "action": "Организовывать",
+            "object": "поток проектов и доработок в формате подряда (оценка стека, ставка, доступность)",
+            "context": "подрядная занятость с постоянным потоком задач",
+            "cluster": "project_coordination",
+            "confidence": 0.45,
+            "reasoning": "Обязательства по постоянному потоку проектов требуют планирования загрузки и координации сроков; косвенно, на уровне самоорганизации исполнителя."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С-Битрикс (компоненты, инфоблоки, шаблоны сайта)",
+            "D7 API и кастомная компонентная разработка",
+            "HTML/CSS адаптивная верстка",
+            "Контент-менеджмент и структура инфоблоков",
+            "Базовое on-page SEO",
+            "Веб-аналитика и настройка событий/целей, сквозная отчетность",
+            "Подрядный формат работы: портфолио кейсов с метриками, ставка и доступность"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_05",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "CRM-маркетолог (B2B, ИТ-сегмент)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "реализовывать",
+            "object": "CRM-стратегии прогрева и реактивации клиентской базы",
+            "context": "B2B CRM-маркетинг, повторные/дополнительные/кросс-продажи",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Задача — влиять на поведение существующих клиентов (прогрев, реактивация, допродажа), то есть это коммуникационное воздействие с целью продажи, а не работа с данными или визуалом."
+          },
+          {
+            "action": "разрабатывать",
+            "object": "сообщения для сегментированных групп клиентов",
+            "context": "маркетинговые цепочки и CJM",
+            "cluster": "persuasive_communication",
+            "confidence": 0.9,
+            "reasoning": "Создание продающих/нативных сообщений под сегменты — классический копирайтинг и убеждающая коммуникация."
+          },
+          {
+            "action": "сегментировать",
+            "object": "клиентскую базу",
+            "context": "CRM-маркетинг, построение маркетинговых цепочек",
+            "cluster": "data_analysis",
+            "confidence": 0.55,
+            "reasoning": "Сегментация требует работы с данными о клиентах, метриками и группами; напрямую в тексте не выделено, но имплицитно необходимо для сообщений по сегментам и CJM."
+          },
+          {
+            "action": "планировать и реализовывать",
+            "object": "мероприятия по коммуникации с клиентами",
+            "context": "омниканальные маркетинговые кампании",
+            "cluster": "project_coordination",
+            "confidence": 0.7,
+            "reasoning": "Планирование и организация мероприятий/кампаний — управленческая и организационная активность с расстановкой приоритетов и сроков."
+          },
+          {
+            "action": "выстраивать и вести",
+            "object": "общение по каналам коммуникации в точках касания",
+            "context": "мессенджеры, email, соцсети, форумы, цифровые и нецифровые каналы",
+            "cluster": "audience_engagement",
+            "confidence": 0.9,
+            "reasoning": "Регулярное взаимодействие с аудиторией в соцсетях, мессенджерах и на форумах — прямое попадание в SMM/community management и социальное взаимодействие."
+          },
+          {
+            "action": "стимулировать",
+            "object": "повторные и кросс-продажи, лояльность клиентов",
+            "context": "CRM-кампании для B2B-клиентов",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Стимулирование продаж и лояльности через коммуникацию — убеждающее воздействие и influence-маркетинг."
+          },
+          {
+            "action": "создавать",
+            "object": "материалы для автоворонок",
+            "context": "автоматизированные маркетинговые воронки",
+            "cluster": "persuasive_communication",
+            "confidence": 0.7,
+            "reasoning": "Ключевое действие — создание контента (текстов, писем, сообщений) для воронки; это копирайтинг внутри маркетинговой автоматизации."
+          },
+          {
+            "action": "проектировать",
+            "object": "сценарии автоворонок и маркетинговых цепочек",
+            "context": "маркетинговая автоматизация, CJM",
+            "cluster": "ai_automation_lowcode",
+            "confidence": 0.5,
+            "reasoning": "Автоворонка — это автоматизированный workflow с триггерами и шагами; проектирование таких сценариев относится к low-code автоматизации (без явного указания на ИИ-инструменты)."
+          },
+          {
+            "action": "формировать и развивать",
+            "object": "сообщество пользователей",
+            "context": "B2B-ИТ продукт (1С:ТОИР, Итилиум, 1С:RCM)",
+            "cluster": "audience_engagement",
+            "confidence": 0.9,
+            "reasoning": "Построение и модерация пользовательского сообщества — community management."
+          },
+          {
+            "action": "создавать",
+            "object": "продающие и нативные тексты, работать со смыслами",
+            "context": "B2B-продвижение в ИТ",
+            "cluster": "persuasive_communication",
+            "confidence": 0.92,
+            "reasoning": "Прямое требование к копирайтингу и смысловой упаковке — убеждающая коммуникация."
+          },
+          {
+            "action": "формулировать и достигать",
+            "object": "цели маркетинговых кампаний",
+            "context": "самоорганизация и результативность в команде",
+            "cluster": "project_coordination",
+            "confidence": 0.6,
+            "reasoning": "Целеполагание и контроль результата — организация собственной работы и приоритетов."
+          },
+          {
+            "action": "вести",
+            "object": "письменную и устную коммуникацию с клиентами и командой",
+            "context": "работа в команде, B2B-переговоры",
+            "cluster": "persuasive_communication",
+            "confidence": 0.65,
+            "reasoning": "Коммуникативные навыки в продающем и командном контексте; ближе всего к убеждающей коммуникации, также пересекается с audience_engagement."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "CRM-маркетинг и жизненный цикл клиента (прогрев, реактивация, удержание)",
+            "B2B-маркетинг, желательно в ИТ/софтверных продуктах",
+            "CJM и маркетинговые цепочки",
+            "Email-маркетинг и мессенджер-каналы, автоворонки",
+            "Управление сообществом и соцсети/форумы",
+            "Продуктовый контекст: 1С:ТОИР, Service Desk «Итилиум», 1С:RCM (ITSM/ТОиР/RCM-решения)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_06",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Преподаватель курса 1С:ЗУП",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "conduct",
+            "object": "live broadcasts",
+            "context": "1C:ZUP course delivery",
+            "cluster": "audience_engagement",
+            "confidence": 0.8,
+            "reasoning": "Live broadcasts require engaging and interacting with a live learner audience; audience_engagement covers social interaction and community-facing communication."
+          },
+          {
+            "action": "update",
+            "object": "course content",
+            "context": "1C:ZUP training course",
+            "cluster": "information_structuring",
+            "confidence": 0.7,
+            "reasoning": "Updating course materials involves organizing and structuring complex domain content into clear educational modules."
+          },
+          {
+            "action": "curate",
+            "object": "course learners",
+            "context": "answering questions before live sessions",
+            "cluster": "audience_engagement",
+            "confidence": 0.8,
+            "reasoning": "Learner support and Q&A moderation are audience/community interaction tasks."
+          },
+          {
+            "action": "analyze",
+            "object": "typical learner mistakes",
+            "context": "1C:ZUP course curation",
+            "cluster": "research_and_analysis",
+            "confidence": 0.75,
+            "reasoning": "Identifying and interpreting recurring errors requires data/insight extraction from learner performance."
+          },
+          {
+            "action": "convey",
+            "object": "knowledge",
+            "context": "teaching 1C:ZUP to course listeners",
+            "cluster": "persuasive_communication",
+            "confidence": 0.75,
+            "reasoning": "Explaining complex material clearly to influence understanding is a communication/influence capability."
+          },
+          {
+            "action": "apply",
+            "object": "1C:ZUP configuration and HR/payroll functionality",
+            "context": "course instruction and demonstration",
+            "cluster": "needs_discovery",
+            "confidence": 0.8,
+            "reasoning": "1C:ZUP is a specialized HR/payroll software domain not represented in the active ontology clusters."
+          },
+          {
+            "action": "demonstrate",
+            "object": "full-cycle HR specialist and payroll calculator workflow",
+            "context": "1C:ZUP",
+            "cluster": "needs_discovery",
+            "confidence": 0.8,
+            "reasoning": "Full-cycle HR and payroll operations in 1C:ZUP are domain-specific expertise outside the listed clusters."
+          },
+          {
+            "action": "communicate",
+            "object": "with students respectfully and grammatically",
+            "context": "course instruction",
+            "cluster": "persuasive_communication",
+            "confidence": 0.7,
+            "reasoning": "Clear, respectful verbal communication supports teaching and audience understanding."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С:ЗУП",
+            "кадровое делопроизводство",
+            "расчет заработной платы",
+            "учет отпусков, больничных и командировок",
+            "кадровая отчетность",
+            "преподавание"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_07",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "IT / B2B Tech Copywriter & Content Marketing Writer",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "write and rewrite",
+            "object": "marketing and editorial content (articles, news, descriptions, advertising copy)",
+            "context": "websites and product landing pages of an IT / consulting B2B company",
+            "cluster": "persuasive_communication",
+            "confidence": 0.92,
+            "reasoning": "The role is a copywriter producing ad copy, product descriptions and landing content whose explicit purpose is to attract and convince a B2B audience — the core of persuasive communication / copywriting."
+          },
+          {
+            "action": "simplify and rewrite",
+            "object": "complex technical IT texts",
+            "context": "making product information understandable and engaging for any site visitor",
+            "cluster": "information_structuring",
+            "confidence": 0.86,
+            "reasoning": "The task is to restructure dense technical material into clear, logically organized, easy-to-digest explanations — organizing complex information into a comprehensible structure."
+          },
+          {
+            "action": "write",
+            "object": "technical blog articles and longreads",
+            "context": "company blog and external tech platforms (Habr, VC)",
+            "cluster": "storytelling",
+            "confidence": 0.88,
+            "reasoning": "Long-form narrative articles built from expert input and case studies are narratives designed to engage and hold a reader's attention over extended formats."
+          },
+          {
+            "action": "conduct interviews and gather information",
+            "object": "from clients, sales managers, technical specialists and developers",
+            "context": "preparing company case studies and expert publications",
+            "cluster": "research_and_analysis",
+            "confidence": 0.9,
+            "reasoning": "Interviewing stakeholders and collecting primary source material is data/insight gathering that feeds downstream content — classic research and analysis."
+          },
+          {
+            "action": "rework",
+            "object": "raw expert statements and case materials into publishable articles",
+            "context": "expert content production for site and blogs",
+            "cluster": "storytelling",
+            "confidence": 0.84,
+            "reasoning": "Turning scattered expert input into a coherent, engaging narrative is narrative construction — storytelling rather than pure transcription or data work."
+          },
+          {
+            "action": "analyze",
+            "object": "marketing and editorial performance metrics of published articles",
+            "context": "content marketing measurement and iteration",
+            "cluster": "data_analysis",
+            "confidence": 0.9,
+            "reasoning": "Working with content performance numbers (traffic, engagement, editorial KPIs) to evaluate and improve output is quantitative metric work."
+          },
+          {
+            "action": "adapt",
+            "object": "writing style across registers",
+            "context": "from formal business to conversational tone for different B2B channels",
+            "cluster": "persuasive_communication",
+            "confidence": 0.78,
+            "reasoning": "Switching tone and register deliberately to match audience and channel goals is a controlled influence/communication skill tied to copywriting craft."
+          },
+          {
+            "action": "maintain and grow",
+            "object": "blogs and social accounts",
+            "context": "ongoing audience building and content distribution",
+            "cluster": "audience_engagement",
+            "confidence": 0.8,
+            "reasoning": "Running blogs and accounts presupposes sustained interaction with a follower community — social media and community management territory."
+          },
+          {
+            "action": "collaborate",
+            "object": "with marketers, PR managers, product managers and client-facing managers",
+            "context": "cross-functional content team inside the company",
+            "cluster": "project_coordination",
+            "confidence": 0.85,
+            "reasoning": "The candidate must coordinate content work across multiple stakeholders and functions — briefing, aligning, and managing deliverables within a team workflow."
+          },
+          {
+            "action": "generate",
+            "object": "unique content concepts and topic ideas",
+            "context": "content ideation for IT products and customer cases",
+            "cluster": "creative_ideation",
+            "confidence": 0.76,
+            "reasoning": "Producing original angles, formats and topic concepts for articles, cases and publications is concept development and brainstorming."
+          },
+          {
+            "action": "learn and absorb",
+            "object": "technical intricacies of the product and accounting systems (1C:ERP)",
+            "context": "onboarding into a cloud / IT provider domain",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.55,
+            "reasoning": "The requirement to willingly dig into technical product details and accounting/ERP systems implies technical comprehension and troubleshooting of domain specifics, not authoring code."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "B2B content marketing",
+            "IT and cloud provider products",
+            "technical writing platforms (Habr, VC)",
+            "1C:ERP and accounting/ERP systems",
+            "editorial and marketing metrics (traffic, engagement)",
+            "PR and product marketing collaboration workflows"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_08",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Graphic Designer (Middle/Senior)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать и поддерживать",
+            "object": "визуальный стиль компании",
+            "context": "визуальная коммуникация в социальных сетях",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "Создание и поддержание визуального стиля для соцсетей — классическая задача графического дизайна, не связанная с генеративным ИИ."
+          },
+          {
+            "action": "Разрабатывать",
+            "object": "корпоративные материалы (презентации, рекламные материалы)",
+            "context": "участие в выставках и корпоративные коммуникации",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "Дизайн презентаций и рекламных материалов относится к визуальной композиции."
+          },
+          {
+            "action": "Подготавливать",
+            "object": "инфографику и графические материалы",
+            "context": "статьи и лонгриды",
+            "cluster": "visual_composition",
+            "confidence": 0.9,
+            "reasoning": "Инфографика и графические иллюстрации для контента — визуальный дизайн, хотя и включает структурирование информации."
+          },
+          {
+            "action": "Создавать",
+            "object": "визуал для социальных сетей",
+            "context": "digital-сфера",
+            "cluster": "visual_composition",
+            "confidence": 0.9,
+            "reasoning": "Создание цифрового визуала для соцсетей — задача графического дизайна."
+          },
+          {
+            "action": "Владеть",
+            "object": "Figma, Adobe Illustrator, Photoshop",
+            "context": "инструменты графического дизайна",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "Профессиональное владение инструментами дизайна — часть визуальной композиции."
+          },
+          {
+            "action": "Применять",
+            "object": "правила верстки и типографики",
+            "context": "графический дизайн",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "Верстка и типографика — базовые принципы визуального дизайна."
+          },
+          {
+            "action": "Подготавливать",
+            "object": "макеты к печати",
+            "context": "полиграфия",
+            "cluster": "visual_composition",
+            "confidence": 0.9,
+            "reasoning": "Подготовка макетов к печати — производственный навык в визуальном дизайне."
+          },
+          {
+            "action": "Создавать и поддерживать",
+            "object": "сайты на Tilda",
+            "context": "веб-дизайн",
+            "cluster": "visual_composition",
+            "confidence": 0.8,
+            "reasoning": "Tilda — no-code конструктор для визуального веб-дизайна; работа не связана с ИИ."
+          },
+          {
+            "action": "Создавать",
+            "object": "видео и 3D-графику",
+            "context": "After Effects и 3D",
+            "cluster": "visual_composition",
+            "confidence": 0.9,
+            "reasoning": "Моушн-дизайн и 3D-графика относятся к визуальным искусствам."
+          },
+          {
+            "action": "Участвовать в развитии",
+            "object": "гайдлайна и визуала коммуникаций",
+            "context": "брендинг",
+            "cluster": "visual_composition",
+            "confidence": 0.85,
+            "reasoning": "Развитие бренд-гайдлайна и визуальных коммуникаций — задача визуального дизайна."
+          },
+          {
+            "action": "Презентовать",
+            "object": "лучшую работу из портфолио",
+            "context": "собеседование",
+            "cluster": "persuasive_communication",
+            "confidence": 0.7,
+            "reasoning": "Презентация портфолио на собеседовании направлена на убеждение нанимателя и относится к убеждающей коммуникации."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "графический дизайн",
+            "digital-дизайн",
+            "визуал для соцсетей",
+            "полиграфия",
+            "типографика",
+            "верстка",
+            "брендинг и гайдлайны",
+            "маркетинговые и PR-материалы",
+            "Figma",
+            "Adobe Illustrator",
+            "Adobe Photoshop",
+            "Tilda",
+            "After Effects",
+            "3D-графика"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_09",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "eCommerce UX/UI Designer (Figma, 1C-Bitrix)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Design",
+            "object": "web and mobile user interfaces for eCommerce projects",
+            "context": "Figma, online stores on 1C-Bitrix",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "This is classic UI/layout design work (web + mobile interfaces in Figma). No generative AI tooling is mentioned, so traditional visual design cluster applies."
+          },
+          {
+            "action": "Create",
+            "object": "design mockups of varying complexity for eCommerce projects",
+            "context": "eCommerce agency design production",
+            "cluster": "visual_composition",
+            "confidence": 0.93,
+            "reasoning": "Producing pixel-level design mockups is a core visual composition activity."
+          },
+          {
+            "action": "Elaborate",
+            "object": "user scenarios and interaction logic",
+            "context": "UX design of online stores",
+            "cluster": "creative_ideation",
+            "confidence": 0.7,
+            "reasoning": "Designing user flows and interaction concepts requires conceptual development of how the user moves through a store; this is ideation/concept work rather than raw visual execution."
+          },
+          {
+            "action": "Present and defend",
+            "object": "design decisions and rationale",
+            "context": "client-facing design defense and internal review",
+            "cluster": "persuasive_communication",
+            "confidence": 0.9,
+            "reasoning": "The role explicitly requires justifying and defending chosen solutions before the customer, which is influence/argumentation skill."
+          },
+          {
+            "action": "Test and validate",
+            "object": "each mockup against technical specifications, prototype and usability common sense",
+            "context": "internal design quality control process",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.68,
+            "reasoning": "Systematic verification/fault-finding in mockups to catch errors and bugs cheaply before layout and integration is a technical review/troubleshooting activity."
+          },
+          {
+            "action": "Understand",
+            "object": "core principles of markup/HTML layout",
+            "context": "design-to-code transferability",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.72,
+            "reasoning": "Grasping how designs translate into code (layout principles) is a technical engineering-adjacent competency needed to make designs feasible."
+          },
+          {
+            "action": "Hand off and consult",
+            "object": "final mockups to frontend developers",
+            "context": "design-to-development transfer on 1C-Bitrix projects",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.65,
+            "reasoning": "Accompanying and advising the frontend developer on implementation is a technical collaboration/support activity around layout and markup."
+          },
+          {
+            "action": "Develop and refine",
+            "object": "internal design development standards and verification checklists",
+            "context": "agency design process maturity",
+            "cluster": "information_structuring",
+            "confidence": 0.72,
+            "reasoning": "Turning recurring design requirements into documented standards and structured checklists is organizing information into clear, reusable structures."
+          },
+          {
+            "action": "Collaborate",
+            "object": "within a cross-functional team (manager, tech director, coder, developer, QA, sysadmin) on store builds and support",
+            "context": "1C-Bitrix eCommerce project delivery",
+            "cluster": "project_coordination",
+            "confidence": 0.76,
+            "reasoning": "Working inside a clearly role-divided delivery process from scratch and in support is coordinated project work across a team."
+          },
+          {
+            "action": "Meet",
+            "object": "deadlines and commitments",
+            "context": "freelance/part-time remote engagement",
+            "cluster": "project_coordination",
+            "confidence": 0.8,
+            "reasoning": "Reliability in hitting agreed timelines and obligations is a core organizational/management reliability competency."
+          },
+          {
+            "action": "Maintain",
+            "object": "high level of attention to detail and design taste",
+            "context": "raising the design and usability bar of eCommerce projects",
+            "cluster": "visual_composition",
+            "confidence": 0.75,
+            "reasoning": "Aesthetic judgment and detail discipline are quality attributes of visual design craft rather than a separate domain."
+          },
+          {
+            "action": "Demonstrate",
+            "object": "portfolio of at least 5 eCommerce design projects",
+            "context": "candidate screening and self-presentation",
+            "cluster": "visual_composition",
+            "confidence": 0.7,
+            "reasoning": "Proof of capability is delivered through visual design artifacts, evidencing applied visual composition experience."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "eCommerce / интернет-магазины",
+            "UX/UI дизайн и юзабилити",
+            "Figma",
+            "1С-Битрикс (платформа магазинов)",
+            "основы верстки (HTML/CSS)",
+            "пользовательские сценарии и прототипирование",
+            "стандарты и чек-листы дизайн-разработки",
+            "презентация и защита дизайна перед заказчиком"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_10",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Performance-маркетолог (Digital Marketer / Growth Marketing)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Разрабатывать",
+            "object": "посадочные страницы (лендинги)",
+            "context": "маркетинговые кампании по продвижению IT-сервисов",
+            "cluster": "visual_composition",
+            "confidence": 0.62,
+            "reasoning": "Создание лендинга — это прежде всего компоновка визуальных блоков, структуры страницы и её оформления; задача не связана с генеративным ИИ, поэтому относится к традиционной визуальной композиции, а не к ai_ кластерам."
+          },
+          {
+            "action": "Разрабатывать",
+            "object": "стратегию продвижения продукта",
+            "context": "digital-маркетинг, планирование каналов и позиционирования",
+            "cluster": "research_and_analysis",
+            "confidence": 0.55,
+            "reasoning": "Стратегия продвижения строится на сборе и осмыслении данных о рынке, конкурентах и целевой аудитории; выделение инсайтов и выбор каналов — суть аналитическая работа."
+          },
+          {
+            "action": "Настраивать и запускать",
+            "object": "рекламные кампании в Яндекс.Директ",
+            "context": "performance-маркетинг, платный трафик",
+            "cluster": "persuasive_communication",
+            "confidence": 0.75,
+            "reasoning": "Запуск и настройка платной рекламы — это инструмент влияния и продаж (объявления, ставки, офферы), то есть персуазивная коммуникация, а не техническая разработка."
+          },
+          {
+            "action": "Обеспечивать",
+            "object": "лидогенерацию с выходом на KPI",
+            "context": "платное привлечение трафика, performance-маркетинг",
+            "cluster": "persuasive_communication",
+            "confidence": 0.7,
+            "reasoning": "Лидогенерация — это привлечение и убеждение аудитории совершить целевое действие через рекламные сообщения, классическая область продаж и влияния."
+          },
+          {
+            "action": "Готовить",
+            "object": "рекламные тексты (продающие тексты, объявления)",
+            "context": "копирайтинг для рекламных кампаний",
+            "cluster": "persuasive_communication",
+            "confidence": 0.95,
+            "reasoning": "Прямое требование «умение и желание писать продающие тексты» — это копирайтинг и убеждение аудитории, ядро персуазивной коммуникации."
+          },
+          {
+            "action": "Создавать",
+            "object": "рекламные баннеры и визуальные материалы",
+            "context": "подготовка рекламных материалов для кампаний",
+            "cluster": "visual_composition",
+            "confidence": 0.8,
+            "reasoning": "Баннеры — традиционная графика и композиция без применения генеративного ИИ, поэтому используется кластер визуальной композиции."
+          },
+          {
+            "action": "Упаковывать",
+            "object": "продукты и услуги, разрабатывать УТП",
+            "context": "продуктовый маркетинг, позиционирование",
+            "cluster": "persuasive_communication",
+            "confidence": 0.72,
+            "reasoning": "Упаковка продукта и разработка уникального торгового предложения — это формулирование убеждающего ценностного сообщения для рынка, относится к продажам и влиянию."
+          },
+          {
+            "action": "Анализировать",
+            "object": "рекламные кампании в Яндекс.Метрике и Google Analytics",
+            "context": "веб-аналитика и оценка эффективности трафика",
+            "cluster": "data_analysis",
+            "confidence": 0.9,
+            "reasoning": "Работа с числовыми метриками, отчётами и показателями эффективности кампаний — прямая задача анализа данных."
+          },
+          {
+            "action": "Оперировать",
+            "object": "метриками LTV, CAC, воронкой конверсии и атрибуцией",
+            "context": "юнит-экономика и оценка окупаемости маркетинга",
+            "cluster": "data_analysis",
+            "confidence": 0.88,
+            "reasoning": "Перечисленные сущности — количественные экономические метрики, требующие расчётов и интерпретации числовых данных, что соответствует кластеру анализа данных."
+          },
+          {
+            "action": "Применять",
+            "object": "базовые принципы SEO",
+            "context": "органическое продвижение и поисковый трафик",
+            "cluster": "research_and_analysis",
+            "confidence": 0.5,
+            "reasoning": "SEO-понимание опирается на исследование поискового спроса, семантики и конкурентного анализа выдачи; ближайший доступный кластер — сбор и анализ информации."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "performance-маркетинг и платный трафик (Яндекс.Директ)",
+            "веб-аналитика: Яндекс.Метрика, Google Analytics",
+            "юнит-экономика: LTV, CAC, воронка конверсии, атрибуция",
+            "копирайтинг и продающие тексты",
+            "продуктовый маркетинг и УТП",
+            "SEO-основы",
+            "рынок IT-решений и платформа 1С (Инфостарт)",
+            "лендингостроение и конверсионный дизайн"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_11",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Веб-разработчик / Дизайнер (CMS Bitrix + векторная графика)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Редактировать и дорабатывать",
+            "object": "Готовый сайт",
+            "context": "Веб-разработка на CMS 1С-Битрикс",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.88,
+            "reasoning": "Задача — внесение изменений в существующий работающий сайт: правка шаблонов, доработка функционала, устранение несоответствий. Это инженерная работа с технической системой (CMS), а не генерация контента и не работа с ИИ. Ближайший подходящий кластер — technical_problem_solving (инженерия и технический troubleshooting)."
+          },
+          {
+            "action": "Работать",
+            "object": "1С-Битрикс (админка, шаблоны, модули)",
+            "context": "Поддержка и сопровождение корпоративного сайта",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9,
+            "reasoning": "Владение конкретной платформой/CMS — это прикладной технический навык. Кластер ai_engineering не подходит, так как работа не связана с ML/LLM. Поэтому technical_problem_solving."
+          },
+          {
+            "action": "Отрисовать",
+            "object": "Логотип в векторном формате",
+            "context": "Графический дизайн по готовому макету",
+            "cluster": "visual_composition",
+            "confidence": 0.95,
+            "reasoning": "Речь о традиционной визуальной работе — векторная отрисовка графики (Illustrator/Figma-подобные инструменты). Генеративный ИИ в задаче не упоминается, поэтому применяется кластер visual_composition, а не ai_content_creation. Идеация (creative_ideation) не задействована, так как макет уже готов."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1С-Битрикс (CMS)",
+            "веб-разработка и поддержка существующих сайтов",
+            "векторная графика и графический дизайн",
+            "работа по готовым макетам"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_12",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Онлайн-ассистент предпринимателя (административно-организационная поддержка)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Ведение и оформление",
+            "object": "документов в 1С (первичная документация, счета, накладные)",
+            "context": "документооборот и учёт в сфере поставок для ресторанов",
+            "cluster": "information_structuring",
+            "confidence": 0.85,
+            "reasoning": "Задача — не расчётная аналитика, а приведение документов в порядок и поддержание структуры документооборота в учётной системе. Это организация информации в строгие структуры, что соответствует information_structuring, а не data_analysis."
+          },
+          {
+            "action": "Организация",
+            "object": "доставок и взаимодействие с водителем",
+            "context": "логистика поставок (ресторанный бизнес)",
+            "cluster": "project_coordination",
+            "confidence": 0.92,
+            "reasoning": "Координация людей и логистических шагов во времени — классическая управленческая/организационная активность, попадающая в project_coordination."
+          },
+          {
+            "action": "Организация",
+            "object": "созвонов и встреч (согласование времени, приглашения, напоминания)",
+            "context": "административная поддержка предпринимателя",
+            "cluster": "project_coordination",
+            "confidence": 0.9,
+            "reasoning": "Планирование и синхронизация активностей участников — задача управления и организации, поэтому project_coordination."
+          },
+          {
+            "action": "Ведение",
+            "object": "календаря предпринимателя",
+            "context": "тайм-менеджмент и административная поддержка",
+            "cluster": "project_coordination",
+            "confidence": 0.93,
+            "reasoning": "Планирование расписания и приоритетов — организационная функция, ядро project_coordination."
+          },
+          {
+            "action": "Поиск и оформление",
+            "object": "информации (подбор, проверка и презентация данных)",
+            "context": "подготовка справок и материалов для предпринимателя",
+            "cluster": "research_and_analysis",
+            "confidence": 0.86,
+            "reasoning": "Ключевое действие — сбор информации и извлечение из неё нужных сведений, что относится к research_and_analysis; оформление результата — сопутствующая структуризация."
+          },
+          {
+            "action": "Поддержка и решение",
+            "object": "личных дел и бытовых поручений предпринимателя",
+            "context": "персональная ассистенция (personal assistant)",
+            "cluster": "project_coordination",
+            "confidence": 0.8,
+            "reasoning": "Разнородные поручения с планированием, сроками и исполнителями — организационная координация, поэтому project_coordination."
+          },
+          {
+            "action": "Работа в",
+            "object": "Google-программах (Docs/Sheets/Calendar/Drive) и Notion",
+            "context": "инструменты организации информации и совместной работы",
+            "cluster": "information_structuring",
+            "confidence": 0.9,
+            "reasoning": "Инструменты используются для создания и поддержания баз знаний, таблиц и рабочих пространств — то есть структурирования информации; AI-инструментов в вакансии нет, поэтому не используется ai_-кластер."
+          },
+          {
+            "action": "Генерация",
+            "object": "идей и нестандартных решений (креативность, системное мышление)",
+            "context": "повседневные задачи ассистента и оптимизация процессов",
+            "cluster": "creative_ideation",
+            "confidence": 0.72,
+            "reasoning": "Требование креативности предполагает разработку идей и вариантов решений — creative_ideation; системное мышление усиливает этот кластер, но не превращает задачу в техническую."
+          },
+          {
+            "action": "Коммуникация и координация",
+            "object": "внешних и внутренних контрагентов (водитель, поставщики, партнёры)",
+            "context": "деловая переписка и согласование условий",
+            "cluster": "project_coordination",
+            "confidence": 0.78,
+            "reasoning": "Коммуникативные способности здесь прикладные — согласование действий и сроков, а не продажи и не влияние на аудиторию, поэтому project_coordination, а не persuasive_communication или audience_engagement."
+          },
+          {
+            "action": "Участие в",
+            "object": "продажах с получением процента (потенциальный карьерный рост)",
+            "context": "маркетплейсы и продажи, перспектива расширения роли",
+            "cluster": "persuasive_communication",
+            "confidence": 0.4,
+            "reasoning": "Ссылка на процент от продаж указывает на возможное подключение к продажам и работе с клиентами — это persuasive_communication; низкая уверенность, так как задача заявлена лишь как перспектива, а не текущая обязанность."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Документооборот и первичная документация в 1С",
+            "Логистика поставок для HoReCa (рестораны)",
+            "Продажи на маркетплейсах (общий контекст бизнеса)",
+            "Google Workspace (Docs, Sheets, Calendar, Drive)",
+            "Notion (ведение рабочих пространств и баз знаний)",
+            "Тайм-менеджмент и календарное планирование",
+            "Организация мероприятий и созвонов",
+            "Деловая коммуникация и работа с подрядчиками"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_13",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Бухгалтер / Finance & Tax Accountant (Infobusiness)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "forming",
+            "object": "accounting strategy and optimal accounting algorithm",
+            "context": "infobusiness accounting under applicable tax legislation",
+            "cluster": "needs_discovery",
+            "confidence": 0.9,
+            "reasoning": "Accounting strategy design and algorithm selection for bookkeeping is a finance/accounting domain not represented among the active ontology clusters (no finance, tax, or bookkeeping cluster exists). It is a genuine new domain, so 'needs_discovery' is used."
+          },
+          {
+            "action": "developing",
+            "object": "risk mitigation algorithms for accounting and tax records",
+            "context": "tax and accounting compliance",
+            "cluster": "needs_discovery",
+            "confidence": 0.88,
+            "reasoning": "Designing mitigation algorithms for financial and tax risk is a specialized accounting/tax-risk discipline absent from the ontology. Although it resembles 'technical_problem_solving', the object is financial/tax risk, not engineering, so it belongs to a new domain."
+          },
+          {
+            "action": "maintaining",
+            "object": "financial accounting and bank interactions (statements, payment documents)",
+            "context": "corporate banking operations",
+            "cluster": "needs_discovery",
+            "confidence": 0.9,
+            "reasoning": "Financial bookkeeping, bank statement reconciliation, and payment document generation are core accounting operations not covered by any active cluster. This is a new finance domain."
+          },
+          {
+            "action": "maintaining",
+            "object": "accounting and reporting",
+            "context": "infobusiness / online education",
+            "cluster": "needs_discovery",
+            "confidence": 0.9,
+            "reasoning": "Bookkeeping and reporting for an infobusiness entity is an accounting domain capability with no matching ontology cluster."
+          },
+          {
+            "action": "maintaining",
+            "object": "financial accounting",
+            "context": "infobusiness / online education",
+            "cluster": "needs_discovery",
+            "confidence": 0.9,
+            "reasoning": "Financial accounting in the infobusiness context is a finance/bookkeeping capability outside the active ontology clusters."
+          },
+          {
+            "action": "operating",
+            "object": "1C accounting software",
+            "context": "bookkeeping and reporting",
+            "cluster": "needs_discovery",
+            "confidence": 0.86,
+            "reasoning": "Proficiency in 1C is specialized accounting-software operation, a domain not present in the ontology (not general technical problem solving nor low-code automation)."
+          },
+          {
+            "action": "interpreting",
+            "object": "RF tax legislation applicable to infobusiness",
+            "context": "tax compliance",
+            "cluster": "needs_discovery",
+            "confidence": 0.88,
+            "reasoning": "Applying and interpreting Russian tax law is specialized tax/legal domain knowledge that does not map to any active cluster; it is a new domain."
+          },
+          {
+            "action": "thinking",
+            "object": "strategically and acting proactively",
+            "context": "financial and tax management",
+            "cluster": "project_coordination",
+            "confidence": 0.5,
+            "reasoning": "Strategic thinking and proactive action are management/organization-adjacent soft skills, closest to the project_coordination cluster (management and organization). Confidence is moderate because the cue is a soft skill rather than a concrete coordination task."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Accounting and bookkeeping (бухгалтерский учет)",
+            "Russian tax legislation (налоговое законодательство РФ)",
+            "Infobusiness / online education finance",
+            "1C accounting software",
+            "Corporate banking and payment document processing",
+            "Financial reporting",
+            "Tax and accounting risk mitigation",
+            "Strategic financial planning"
+          ]
+        }
+      }
+    },
+    {
+      "id": "real_neg_14",
+      "domain": "other",
+      "profile": {
+        "specialty_title": "Менеджер по продажам (Sales Manager, Москва/МО)",
+        "domain": "General",
+        "capabilities": [
+          {
+            "action": "Обрабатывать",
+            "object": "клиентскую активность (входящие обращения и заявки)",
+            "context": "продажи в офисе, работа с лидами",
+            "cluster": "audience_engagement",
+            "confidence": 0.6,
+            "reasoning": "Задача — постоянно находиться в контакте с активной клиентской базой и оперативно реагировать на обращения, что относится к социальному взаимодействию с аудиторией, а не к созданию контента или аналитике."
+          },
+          {
+            "action": "Консультировать",
+            "object": "клиентов",
+            "context": "продажи, работа по скриптам",
+            "cluster": "persuasive_communication",
+            "confidence": 0.85,
+            "reasoning": "Консультирование в продажах — это прямое убеждающее коммуникативное воздействие на клиента с целью склонения к покупке, ядро кластера persuasive_communication."
+          },
+          {
+            "action": "Осуществлять допродажи",
+            "object": "дополнительные товары и услуги",
+            "context": "продажи, увеличение среднего чека",
+            "cluster": "persuasive_communication",
+            "confidence": 0.95,
+            "reasoning": "Апсейл — классическая техника влияния и убеждения клиента, полностью относится к persuasive_communication."
+          },
+          {
+            "action": "Вести",
+            "object": "отчётность по продажам",
+            "context": "внутренняя отчётность менеджера",
+            "cluster": "information_structuring",
+            "confidence": 0.7,
+            "reasoning": "Ведение отчётности — это приведение разрозненных данных о работе в упорядоченную, читаемую структуру; ближе всего к information_structuring, а не к глубокой аналитике."
+          },
+          {
+            "action": "Взаимодействовать",
+            "object": "с курьерами",
+            "context": "операционная логистика и доставка",
+            "cluster": "project_coordination",
+            "confidence": 0.75,
+            "reasoning": "Координация действий с внешними исполнителями (курьерами) для выполнения заказов — типичная организационно-управленческая задача кластера project_coordination."
+          },
+          {
+            "action": "Собирать и подготавливать",
+            "object": "продукцию к отправке",
+            "context": "операционная работа в офисе/на складе",
+            "cluster": "project_coordination",
+            "confidence": 0.45,
+            "reasoning": "Это исполнительская операционная задача по организации потока заказа (комплектация и подготовка), относится к организационно-процессной координации; отдельного «складского» кластера в онтологии нет."
+          },
+          {
+            "action": "Контролировать",
+            "object": "качество работы",
+            "context": "контроль процессов и результата",
+            "cluster": "project_coordination",
+            "confidence": 0.5,
+            "reasoning": "Контроль качества работы — управленческая функция мониторинга исполнения процессов, вписывается в project_coordination (организация и контроль), а не в техническое решение проблем."
+          },
+          {
+            "action": "Демонстрировать",
+            "object": "грамотную устную и письменную речь",
+            "context": "деловая коммуникация с клиентами",
+            "cluster": "persuasive_communication",
+            "confidence": 0.6,
+            "reasoning": "Требование к качеству деловой речи в продажах напрямую обслуживает убеждающую коммуникацию с клиентами."
+          },
+          {
+            "action": "Работать",
+            "object": "по скриптам продаж",
+            "context": "стандартизированные продажи",
+            "cluster": "persuasive_communication",
+            "confidence": 0.7,
+            "reasoning": "Скрипты — это инструмент влияния и убеждения, реализуемый в диалоге с клиентом, поэтому кластер persuasive_communication."
+          },
+          {
+            "action": "Работать",
+            "object": "в CRM и 1С",
+            "context": "учёт клиентов и заказов в информационных системах",
+            "cluster": "information_structuring",
+            "confidence": 0.7,
+            "reasoning": "Работа в CRM/1С — это внесение, систематизация и структурирование клиентских и операционных данных в учётных системах; ключевой навык — аккуратное структурирование информации."
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "продажи и работа с клиентской базой (опыт от 2 лет)",
+            "техники допродаж и апсейла",
+            "работа по скриптам продаж",
+            "CRM-системы и 1С",
+            "клиентское консультирование",
+            "ведение отчётности",
+            "операционная координация с курьерами и комплектация заказов",
+            "контроль качества работы"
+          ]
+        }
+      }
+    }
+  ]
+}

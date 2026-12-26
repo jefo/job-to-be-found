@@ -1,0 +1,359 @@
+{
+  "dataset": {
+    "path": "eval/datasets/real-seed.json",
+    "version": "0.2.0",
+    "description": "Real Telegram vacancies from local channel exports (raw texts are not committed). Profiles were extracted by the engine prompt with the default seed ontology; relevant labels were assigned by an assistant from the vacancy text and have not been human-reviewed. Do not treat as a gold benchmark.",
+    "candidates": 2,
+    "vacancies": 24
+  },
+  "config": {
+    "k": 3,
+    "embeddingModel": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+    "matcher": "CapabilityMatcher V2"
+  },
+  "generatedAt": "2026-12-26T10:26:58.315Z",
+  "commit": "e8ba5d33e4ed9969be3c97919c5495f84f91e2b1",
+  "candidates": [
+    {
+      "id": "cand_real_smm_content",
+      "domain": "smm_content",
+      "supported": true,
+      "metrics": {
+        "precisionAtK": 0.6666666666666666,
+        "recallAtK": 0.3333333333333333,
+        "mrr": 1
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "vacancyId": "real_smm_03",
+          "score": 0.5044,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "vacancyId": "real_neg_08",
+          "score": 0.4944,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "vacancyId": "real_smm_05",
+          "score": 0.4395,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "vacancyId": "real_smm_01",
+          "score": 0.4161,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "vacancyId": "real_smm_02",
+          "score": 0.3833,
+          "relevant": true
+        },
+        {
+          "rank": 6,
+          "vacancyId": "real_smm_06",
+          "score": 0.3576,
+          "relevant": true
+        },
+        {
+          "rank": 7,
+          "vacancyId": "real_smm_04",
+          "score": 0.3173,
+          "relevant": true
+        },
+        {
+          "rank": 8,
+          "vacancyId": "real_neg_07",
+          "score": 0.3171,
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "vacancyId": "real_neg_11",
+          "score": 0.3115,
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "vacancyId": "real_neg_09",
+          "score": 0.2711,
+          "relevant": false
+        },
+        {
+          "rank": 11,
+          "vacancyId": "real_neg_05",
+          "score": 0.2679,
+          "relevant": false
+        },
+        {
+          "rank": 12,
+          "vacancyId": "real_neg_10",
+          "score": 0.2658,
+          "relevant": false
+        },
+        {
+          "rank": 13,
+          "vacancyId": "real_neg_12",
+          "score": 0.2268,
+          "relevant": false
+        },
+        {
+          "rank": 14,
+          "vacancyId": "real_neg_04",
+          "score": 0.2248,
+          "relevant": false
+        },
+        {
+          "rank": 15,
+          "vacancyId": "real_1c_02",
+          "score": 0.2145,
+          "relevant": false
+        },
+        {
+          "rank": 16,
+          "vacancyId": "real_neg_14",
+          "score": 0.1873,
+          "relevant": false
+        },
+        {
+          "rank": 17,
+          "vacancyId": "real_neg_06",
+          "score": 0.1677,
+          "relevant": false
+        },
+        {
+          "rank": 18,
+          "vacancyId": "real_neg_03",
+          "score": 0.1664,
+          "relevant": false
+        },
+        {
+          "rank": 19,
+          "vacancyId": "real_neg_13",
+          "score": 0.1635,
+          "relevant": false
+        },
+        {
+          "rank": 20,
+          "vacancyId": "real_neg_01",
+          "score": 0.1566,
+          "relevant": false
+        },
+        {
+          "rank": 21,
+          "vacancyId": "real_1c_04",
+          "score": 0.1559,
+          "relevant": false
+        },
+        {
+          "rank": 22,
+          "vacancyId": "real_1c_03",
+          "score": 0.1531,
+          "relevant": false
+        },
+        {
+          "rank": 23,
+          "vacancyId": "real_1c_01",
+          "score": 0.149,
+          "relevant": false
+        },
+        {
+          "rank": 24,
+          "vacancyId": "real_neg_02",
+          "score": 0.1458,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "cand_real_1c_developer",
+      "domain": "1c_erp",
+      "supported": false,
+      "metrics": {
+        "precisionAtK": 0.3333333333333333,
+        "recallAtK": 0.25,
+        "mrr": 1
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "vacancyId": "real_1c_03",
+          "score": 0.5438,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "vacancyId": "real_neg_11",
+          "score": 0.4782,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "vacancyId": "real_neg_03",
+          "score": 0.4637,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "vacancyId": "real_1c_02",
+          "score": 0.4524,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "vacancyId": "real_1c_04",
+          "score": 0.4186,
+          "relevant": true
+        },
+        {
+          "rank": 6,
+          "vacancyId": "real_neg_01",
+          "score": 0.3708,
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "vacancyId": "real_1c_01",
+          "score": 0.3405,
+          "relevant": true
+        },
+        {
+          "rank": 8,
+          "vacancyId": "real_neg_04",
+          "score": 0.3202,
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "vacancyId": "real_neg_12",
+          "score": 0.2906,
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "vacancyId": "real_neg_09",
+          "score": 0.2747,
+          "relevant": false
+        },
+        {
+          "rank": 11,
+          "vacancyId": "real_neg_02",
+          "score": 0.2556,
+          "relevant": false
+        },
+        {
+          "rank": 12,
+          "vacancyId": "real_neg_07",
+          "score": 0.2325,
+          "relevant": false
+        },
+        {
+          "rank": 13,
+          "vacancyId": "real_smm_03",
+          "score": 0.2284,
+          "relevant": false
+        },
+        {
+          "rank": 14,
+          "vacancyId": "real_neg_05",
+          "score": 0.2093,
+          "relevant": false
+        },
+        {
+          "rank": 15,
+          "vacancyId": "real_neg_14",
+          "score": 0.2066,
+          "relevant": false
+        },
+        {
+          "rank": 16,
+          "vacancyId": "real_smm_04",
+          "score": 0.2021,
+          "relevant": false
+        },
+        {
+          "rank": 17,
+          "vacancyId": "real_neg_13",
+          "score": 0.191,
+          "relevant": false
+        },
+        {
+          "rank": 18,
+          "vacancyId": "real_smm_05",
+          "score": 0.182,
+          "relevant": false
+        },
+        {
+          "rank": 19,
+          "vacancyId": "real_neg_06",
+          "score": 0.1774,
+          "relevant": false
+        },
+        {
+          "rank": 20,
+          "vacancyId": "real_neg_08",
+          "score": 0.1754,
+          "relevant": false
+        },
+        {
+          "rank": 21,
+          "vacancyId": "real_neg_10",
+          "score": 0.1711,
+          "relevant": false
+        },
+        {
+          "rank": 22,
+          "vacancyId": "real_smm_01",
+          "score": 0.158,
+          "relevant": false
+        },
+        {
+          "rank": 23,
+          "vacancyId": "real_smm_02",
+          "score": 0.1426,
+          "relevant": false
+        },
+        {
+          "rank": 24,
+          "vacancyId": "real_smm_06",
+          "score": 0.1256,
+          "relevant": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "overall": {
+      "precisionAtK": 0.5,
+      "recallAtK": 0.29166666666666663,
+      "mrr": 1
+    },
+    "supported": {
+      "precisionAtK": 0.6666666666666666,
+      "recallAtK": 0.3333333333333333,
+      "mrr": 1
+    },
+    "uncovered": {
+      "precisionAtK": 0.3333333333333333,
+      "recallAtK": 0.25,
+      "mrr": 1
+    },
+    "byDomain": {
+      "smm_content": {
+        "precisionAtK": 0.6666666666666666,
+        "recallAtK": 0.3333333333333333,
+        "mrr": 1
+      },
+      "1c_erp": {
+        "precisionAtK": 0.3333333333333333,
+        "recallAtK": 0.25,
+        "mrr": 1
+      }
+    }
+  }
+}
