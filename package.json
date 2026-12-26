@@ -30,6 +30,8 @@
     "db:janitor": "tsx src/interface/worker/data-janitor.ts",
     "auth:telegram": "tsx generate-session.ts",
     "import:telegram": "tsx import-telegram-json.ts",
+    "eval": "tsx eval/run-eval.ts",
+    "eval:selftest": "tsx eval/selftest.ts",
     "test:matching": "tsx test-matching-v2.ts",
     "test:capability-pipeline": "tsx test-capability-pipeline.ts",
     "test:self-learning": "tsx test-self-learning.ts",

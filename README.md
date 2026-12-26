@@ -55,6 +55,36 @@ npm run bot:start            # Telegram-бот: профиль -> /feed
 npm run parser:start         # слушать каналы из CHANNELS_TO_WATCH
 ```
 
+## Eval и build in public
+
+В репозитории есть стенд для замеров качества матчинга по доменам:
+
+```bash
+npm run eval:selftest
+npm run eval -- --dataset eval/datasets/starter.json --k 3 \
+  --out eval/results/my-run.json
+```
+
+Что делает `npm run eval`:
+
+- берёт размеченный датасет (`eval/datasets/*.json`): кандидаты, вакансии,
+  `relevant`-метки и признак `supported` у домена;
+- считает эмбеддинги один раз, как при ingestion, и прогоняет
+  `CapabilityMatcher` по всем парам кандидат × вакансия;
+- выводит `P@k`, `R@k`, `MRR` по кандидатам, доменам, группам
+  `supported` / `uncovered` и общий итог;
+- сохраняет воспроизводимый JSON с версией датасета, `k`, моделью
+  эмбеддингов и commit hash.
+
+`eval/datasets/starter.json` — **синтетический стартовый набор** для проверки
+самого стенда, а не доказательство качества движка. Для выводов нужен
+размеченный датасет из реальных вакансий (тексты вакансий в публичный
+репозиторий не коммитятся — только метки/метрики или синтетика).
+
+Формат релизных заметок и правила замеров — в
+[docs/releases/README.md](docs/releases/README.md) и
+[docs/releases/TEMPLATE.md](docs/releases/TEMPLATE.md).
+
 ## Проверки
 
 Отдельного unit-тест-раннера и CI пока нет — это честный статус репозитория. Есть ручные сценарии-скрипты, которым нужны PostgreSQL и `LLM_API_KEY`:
@@ -64,7 +94,7 @@ npm run parser:start         # слушать каналы из CHANNELS_TO_WATC
 - `npm run test:self-learning` — цикл discovery онтологии
 - `npm run test:e2e` и `npm run test:e2e:real-data` — E2E-сценарии на демо-данных
 
-`npm run type-check` проходит без ошибок.
+`npm run type-check` и `npm run eval:selftest` проходят без ошибок.
 
 ## Ограничения
 
@@ -81,6 +111,7 @@ npm run parser:start         # слушать каналы из CHANNELS_TO_WATC
 - [Концепция](docs/concept.md)
 - [Модель способностей](docs/capability-model.md)
 - [Архитектура](docs/architecture.md)
+- [Eval и release notes](docs/releases/README.md)
 
 ## Планы
 

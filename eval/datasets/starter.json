@@ -1,0 +1,579 @@
+{
+  "version": "0.1.0",
+  "description": "Synthetic starter dataset for the eval harness. The uncovered domain models messy extraction (needs_discovery, Russian wording) to show an ontology gap. Replace with human-labeled vacancies before drawing conclusions; do not commit private Telegram exports.",
+  "domains": [
+    {
+      "id": "smm_content",
+      "supported": true,
+      "description": "SMM and content production: covered by the default ontology clusters"
+    },
+    {
+      "id": "1c_erp",
+      "supported": false,
+      "description": "1C / ERP development: illustrative uncovered domain"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_smm_content",
+      "domain": "smm_content",
+      "title": "SMM Content Maker",
+      "profile": {
+        "specialty_title": "SMM Content Maker",
+        "domain": "SMM",
+        "capabilities": [
+          {
+            "action": "edit",
+            "object": "dynamic reels and shorts",
+            "context": "social media",
+            "cluster": "visual_composition",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "engaging posts and stories",
+            "context": "brand community",
+            "cluster": "storytelling",
+            "confidence": 1.0
+          },
+          {
+            "action": "create",
+            "object": "content plans",
+            "context": "digital marketing",
+            "cluster": "information_structuring",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [
+          {
+            "type": "portfolio",
+            "description": "20 reels for an EdTech project",
+            "outcome": "50k views"
+          }
+        ],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM",
+            "Content creation"
+          ]
+        }
+      },
+      "relevant": [
+        "vac_reels_producer",
+        "vac_smm_manager",
+        "vac_content_strategist"
+      ]
+    },
+    {
+      "id": "cand_1c_developer",
+      "domain": "1c_erp",
+      "title": "1C Developer",
+      "profile": {
+        "specialty_title": "1C Developer",
+        "domain": "1C / ERP",
+        "capabilities": [
+          {
+            "action": "develop",
+            "object": "1C modules and business logic",
+            "context": "ERP customization",
+            "cluster": "technical_problem_solving",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "SQL queries for reports",
+            "context": "accounting databases",
+            "cluster": "data_analysis",
+            "confidence": 0.9
+          },
+          {
+            "action": "integrate",
+            "object": "1C with external services via HTTP",
+            "context": "ERP integration",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C",
+            "ERP",
+            "SQL"
+          ]
+        }
+      },
+      "relevant": [
+        "vac_1c_developer",
+        "vac_1c_analyst",
+        "vac_1c_integrator"
+      ]
+    }
+  ],
+  "vacancies": [
+    {
+      "id": "vac_reels_producer",
+      "domain": "smm_content",
+      "title": "Reels Producer",
+      "profile": {
+        "specialty_title": "Reels Producer",
+        "domain": "SMM",
+        "capabilities": [
+          {
+            "action": "edit",
+            "object": "dynamic reels and shorts",
+            "context": "social media",
+            "cluster": "visual_composition",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "short video scripts",
+            "context": "social media marketing",
+            "cluster": "storytelling",
+            "confidence": 0.9
+          },
+          {
+            "action": "create",
+            "object": "content plans",
+            "context": "social media",
+            "cluster": "information_structuring",
+            "confidence": 0.8
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM",
+            "Video production"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_smm_manager",
+      "domain": "smm_content",
+      "title": "SMM Manager",
+      "profile": {
+        "specialty_title": "SMM Manager",
+        "domain": "SMM",
+        "capabilities": [
+          {
+            "action": "manage",
+            "object": "social media accounts",
+            "context": "online communities",
+            "cluster": "audience_engagement",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "engaging posts and stories",
+            "context": "brand community",
+            "cluster": "storytelling",
+            "confidence": 0.9
+          },
+          {
+            "action": "create",
+            "object": "content plans",
+            "context": "marketing",
+            "cluster": "information_structuring",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "SMM"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_content_strategist",
+      "domain": "smm_content",
+      "title": "Content Strategist",
+      "profile": {
+        "specialty_title": "Content Strategist",
+        "domain": "Marketing",
+        "capabilities": [
+          {
+            "action": "create",
+            "object": "content plans",
+            "context": "digital marketing",
+            "cluster": "information_structuring",
+            "confidence": 1.0
+          },
+          {
+            "action": "analyze",
+            "object": "audience and competitors",
+            "context": "social media",
+            "cluster": "research_and_analysis",
+            "confidence": 0.9
+          },
+          {
+            "action": "write",
+            "object": "engaging posts",
+            "context": "brand media",
+            "cluster": "storytelling",
+            "confidence": 0.8
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Marketing",
+            "SMM"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_copywriter",
+      "domain": "smm_content",
+      "title": "Sales Copywriter",
+      "profile": {
+        "specialty_title": "Sales Copywriter",
+        "domain": "Copywriting",
+        "capabilities": [
+          {
+            "action": "write",
+            "object": "sales landing pages",
+            "context": "ecommerce",
+            "cluster": "persuasive_communication",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "email sequences",
+            "context": "marketing",
+            "cluster": "persuasive_communication",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Copywriting"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_motion_designer",
+      "domain": "smm_content",
+      "title": "Motion Designer",
+      "profile": {
+        "specialty_title": "Motion Designer",
+        "domain": "Design",
+        "capabilities": [
+          {
+            "action": "create",
+            "object": "motion graphics",
+            "context": "advertising",
+            "cluster": "visual_composition",
+            "confidence": 1.0
+          },
+          {
+            "action": "animate",
+            "object": "brand characters",
+            "context": "media",
+            "cluster": "visual_composition",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Motion design"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_ui_designer",
+      "domain": "smm_content",
+      "title": "UI/UX Designer",
+      "profile": {
+        "specialty_title": "UI/UX Designer",
+        "domain": "Design",
+        "capabilities": [
+          {
+            "action": "design",
+            "object": "user interfaces",
+            "context": "web products",
+            "cluster": "visual_composition",
+            "confidence": 1.0
+          },
+          {
+            "action": "build",
+            "object": "interactive prototypes",
+            "context": "product design",
+            "cluster": "creative_ideation",
+            "confidence": 0.9
+          },
+          {
+            "action": "conduct",
+            "object": "user research interviews",
+            "context": "UX design",
+            "cluster": "research_and_analysis",
+            "confidence": 0.8
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "UI/UX"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_1c_developer",
+      "domain": "1c_erp",
+      "title": "1C Developer",
+      "profile": {
+        "specialty_title": "1C Developer",
+        "domain": "1C / ERP",
+        "capabilities": [
+          {
+            "action": "дорабатывать",
+            "object": "конфигурации 1С:ERP",
+            "context": "внедрение и поддержка",
+            "cluster": "needs_discovery",
+            "confidence": 0.9
+          },
+          {
+            "action": "писать",
+            "object": "запросы SQL для отчётов",
+            "context": "бухгалтерские базы",
+            "cluster": "data_analysis",
+            "confidence": 0.9
+          },
+          {
+            "action": "настраивать",
+            "object": "обмен 1С с внешними системами",
+            "context": "интеграции",
+            "cluster": "needs_discovery",
+            "confidence": 0.85
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C",
+            "ERP"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_1c_analyst",
+      "domain": "1c_erp",
+      "title": "1C Business Analyst",
+      "profile": {
+        "specialty_title": "1C Business Analyst",
+        "domain": "1C / ERP",
+        "capabilities": [
+          {
+            "action": "собирать",
+            "object": "требования к доработкам 1С",
+            "context": "внедрение ERP",
+            "cluster": "needs_discovery",
+            "confidence": 0.9
+          },
+          {
+            "action": "писать",
+            "object": "SQL-запросы для отчётов",
+            "context": "бухгалтерские базы",
+            "cluster": "data_analysis",
+            "confidence": 0.95
+          },
+          {
+            "action": "настраивать",
+            "object": "отчётность в 1С",
+            "context": "бухгалтерский учёт",
+            "cluster": "needs_discovery",
+            "confidence": 0.85
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C",
+            "ERP",
+            "SQL"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_1c_integrator",
+      "domain": "1c_erp",
+      "title": "1C Integrator",
+      "profile": {
+        "specialty_title": "1C Integrator",
+        "domain": "1C / ERP",
+        "capabilities": [
+          {
+            "action": "интегрировать",
+            "object": "1С с CRM и внешними сервисами",
+            "context": "обмен данными",
+            "cluster": "needs_discovery",
+            "confidence": 0.9
+          },
+          {
+            "action": "разрабатывать",
+            "object": "модули на платформе 1С",
+            "context": "ERP",
+            "cluster": "needs_discovery",
+            "confidence": 0.9
+          },
+          {
+            "action": "писать",
+            "object": "SQL-запросы",
+            "context": "базы данных",
+            "cluster": "data_analysis",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "1C",
+            "ERP",
+            "Integrations"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_backend_php",
+      "domain": "1c_erp",
+      "title": "PHP Backend Developer",
+      "profile": {
+        "specialty_title": "PHP Backend Developer",
+        "domain": "Development",
+        "capabilities": [
+          {
+            "action": "develop",
+            "object": "REST APIs",
+            "context": "web services",
+            "cluster": "technical_problem_solving",
+            "confidence": 1.0
+          },
+          {
+            "action": "write",
+            "object": "SQL queries",
+            "context": "relational databases",
+            "cluster": "data_analysis",
+            "confidence": 0.9
+          },
+          {
+            "action": "deploy",
+            "object": "Docker containers",
+            "context": "backend infrastructure",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.7
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "PHP",
+            "Backend"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_mobile_flutter",
+      "domain": "1c_erp",
+      "title": "Flutter Developer",
+      "profile": {
+        "specialty_title": "Flutter Developer",
+        "domain": "Development",
+        "capabilities": [
+          {
+            "action": "develop",
+            "object": "mobile applications",
+            "context": "iOS and Android",
+            "cluster": "technical_problem_solving",
+            "confidence": 1.0
+          },
+          {
+            "action": "design",
+            "object": "mobile interfaces",
+            "context": "mobile UX",
+            "cluster": "visual_composition",
+            "confidence": 0.8
+          },
+          {
+            "action": "write",
+            "object": "Dart code",
+            "context": "cross-platform apps",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "Mobile development"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vac_devops_engineer",
+      "domain": "1c_erp",
+      "title": "DevOps Engineer",
+      "profile": {
+        "specialty_title": "DevOps Engineer",
+        "domain": "Infrastructure",
+        "capabilities": [
+          {
+            "action": "configure",
+            "object": "CI/CD pipelines",
+            "context": "cloud infrastructure",
+            "cluster": "technical_problem_solving",
+            "confidence": 1.0
+          },
+          {
+            "action": "deploy",
+            "object": "Kubernetes clusters",
+            "context": "production infrastructure",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.9
+          },
+          {
+            "action": "write",
+            "object": "automation scripts",
+            "context": "operations",
+            "cluster": "technical_problem_solving",
+            "confidence": 0.8
+          }
+        ],
+        "evidence": [],
+        "analysis": {
+          "seniority_level": "middle",
+          "domain_knowledge": [
+            "DevOps"
+          ]
+        }
+      }
+    }
+  ]
+}
