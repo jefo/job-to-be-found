@@ -112,6 +112,7 @@ npm run eval -- --dataset eval/datasets/starter.json --k 3 \
 - [Модель способностей](docs/capability-model.md)
 - [Архитектура](docs/architecture.md)
 - [Eval и release notes](docs/releases/README.md)
+- [Roadmap: вехи по бизнес-ценности](docs/roadmap.md)
 
 ## Планы
 
