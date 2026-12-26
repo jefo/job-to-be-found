@@ -1,0 +1,41 @@
+[
+  {
+    "telegramId": "user_maria_uxui",
+    "PIK": {
+      "Role": { "Category": "Design", "Primary": "UX/UI Designer", "Secondary": ["Product Designer"] },
+      "Capabilities": {
+        "Skills": ["Design Systems", "Mobile First", "Prototyping", "User Research"],
+        "Tools": ["Figma", "Protopie"],
+        "Domains": ["Fintech", "Web3", "Crypto"]
+      },
+      "Engagement": { "Format": ["remote"], "Duration": ["ongoing"], "BudgetRange": { "hourlyRate": 45 }, "Timezone": ["UTC+3"] },
+      "Meta": { "ExtractionConfidence": 0.95 }
+    }
+  },
+  {
+    "telegramId": "user_ivan_motion",
+    "PIK": {
+      "Role": { "Category": "Media", "Primary": "Motion Designer", "Secondary": ["Animator"] },
+      "Capabilities": {
+        "Skills": ["2D/3D Animation", "Character Animation", "Motion Graphics"],
+        "Tools": ["After Effects", "Cinema 4D"],
+        "Domains": ["Advertising", "Social Media", "Marketing"]
+      },
+      "Engagement": { "Format": ["freelance"], "Duration": ["project"], "BudgetRange": { "min": 500 }, "Timezone": ["Global"] },
+      "Meta": { "ExtractionConfidence": 0.92 }
+    }
+  },
+  {
+    "telegramId": "user_vlad_sales",
+    "PIK": {
+      "Role": { "Category": "Sales", "Primary": "Sales Manager", "Secondary": ["B2B Sales"] },
+      "Capabilities": {
+        "Skills": ["Telesales", "Negotiation", "CRM", "Closing"],
+        "Tools": ["AmoCRM"],
+        "Domains": ["Real Estate", "Mortgage", "Finance"]
+      },
+      "Engagement": { "Format": ["remote"], "Duration": ["ongoing"], "BudgetRange": { "min": 50000 }, "Timezone": ["MSK"] },
+      "Meta": { "ExtractionConfidence": 0.99 }
+    }
+  }
+]

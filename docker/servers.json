@@ -1,0 +1,14 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "Job To Be Found DB",
+            "Group": "Servers",
+            "Host": "postgres",
+            "Port": 5432,
+            "MaintenanceDB": "job_to_be_found",
+            "Username": "job_user",
+            "PassFile": "/tmp/pgpassfile",
+            "SSLMode": "prefer"
+        }
+    }
+}

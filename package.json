@@ -1,0 +1,61 @@
+{
+  "name": "job-to-be-found",
+  "version": "0.2.0",
+  "description": "Capability matching engine for noisy Telegram job feeds: LLM extraction, local embeddings, pgvector, explainable hybrid scoring.",
+  "license": "MIT",
+  "author": "Evgenii Kaizin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jefo/job-to-be-found"
+  },
+  "homepage": "https://github.com/jefo/job-to-be-found#readme",
+  "keywords": [
+    "job-search",
+    "telegram",
+    "vector-search",
+    "embeddings",
+    "pgvector",
+    "llm",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "db:start": "docker compose up -d",
+    "db:stop": "docker compose down",
+    "db:logs": "docker compose logs -f",
+    "bot:start": "tsx src/interface/tg-bot/index.ts",
+    "parser:start": "tsx src/interface/worker/tg-parser.ts",
+    "indexer:start": "tsx src/interface/worker/indexer.ts",
+    "db:janitor": "tsx src/interface/worker/data-janitor.ts",
+    "auth:telegram": "tsx generate-session.ts",
+    "import:telegram": "tsx import-telegram-json.ts",
+    "test:matching": "tsx test-matching-v2.ts",
+    "test:capability-pipeline": "tsx test-capability-pipeline.ts",
+    "test:self-learning": "tsx test-self-learning.ts",
+    "test:e2e": "tsx test-e2e-stakeholder.ts",
+    "test:e2e:real-data": "tsx test-e2e-real-data.ts"
+  },
+  "dependencies": {
+    "@llamaindex/openai": "^0.4.22",
+    "@types/pg": "^8.16.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "@xenova/transformers": "^2.17.2",
+    "dotenv": "^17.3.1",
+    "grammy": "^1.41.1",
+    "input": "^1.0.1",
+    "llamaindex": "^0.12.1",
+    "pg": "^8.18.0",
+    "qrcode-terminal": "^0.12.0",
+    "telegram": "^2.26.22",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
